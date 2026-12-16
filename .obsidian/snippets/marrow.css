@@ -1,0 +1,68 @@
+/* Marrow: calm, readable pages */
+
+body {
+  --font-text-theme: "Iowan Old Style", "Charter", "Georgia", serif;
+  --font-interface-theme: -apple-system, "Inter", "Segoe UI", sans-serif;
+  --file-line-width: 640px;
+  --line-height-normal: 1.7;
+  --h1-size: 2.1em;
+  --h2-size: 1.25em;
+  --h1-weight: 600;
+  --h2-weight: 600;
+  --link-decoration: none;
+}
+
+.theme-light {
+  --background-primary: #fbfaf7;
+  --text-normal: #2b2a27;
+  --text-muted: #8a867d;
+  --text-accent: #9a5b3c;
+  --interactive-accent: #9a5b3c;
+  --h1-color: #1f1e1c;
+  --h2-color: #9a5b3c;
+}
+
+.theme-dark {
+  --background-primary: #1c1b19;
+  --text-normal: #e6e2da;
+  --text-muted: #8f8a80;
+  --text-accent: #d39a76;
+  --interactive-accent: #d39a76;
+  --h1-color: #f2eee6;
+  --h2-color: #d39a76;
+}
+
+/* Headings */
+.markdown-rendered h1,
+.markdown-source-view.mod-cm6 .cm-header-1 {
+  letter-spacing: -0.01em;
+  margin-bottom: 0.2em;
+}
+
+.markdown-rendered h2 {
+  font-family: var(--font-interface-theme);
+  font-size: 0.8em;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-top: 2.4em;
+  padding-bottom: 0.4em;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+/* Lists breathe a little */
+.markdown-rendered li { margin: 0.25em 0; }
+
+/* Italic lines read as quiet hints */
+.markdown-rendered em { color: var(--text-muted); }
+
+/* Tables: light and clean */
+.markdown-rendered table { border-collapse: collapse; width: 100%; font-size: 0.95em; }
+.markdown-rendered th { font-family: var(--font-interface-theme); font-weight: 600; text-align: left; }
+.markdown-rendered th,
+.markdown-rendered td { border: none; border-bottom: 1px solid var(--background-modifier-border); padding: 0.5em 0.75em 0.5em 0; }
+
+/* Checkboxes for grocery lists */
+.markdown-rendered .task-list-item.is-checked { color: var(--text-muted); text-decoration: line-through; }
+
+/* Hide the properties box at the top of notes */
+.metadata-container { display: none; }

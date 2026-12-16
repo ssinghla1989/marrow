@@ -1,8 +1,7 @@
 {
-  "attachmentFolderPath": "Attachments",
-  "newFileLocation": "folder",
-  "newFileFolderPath": "01 Inbox",
+  "newFileLocation": "root",
   "alwaysUpdateLinks": true,
-  "showLineNumber": false,
-  "readableLineLength": true
+  "readableLineLength": true,
+  "showInlineTitle": false,
+  "defaultViewMode": "preview"
 }
