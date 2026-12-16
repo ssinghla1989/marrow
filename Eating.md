@@ -8,6 +8,8 @@ Eat well without thinking about it: food I enjoy, planned once a week.
 
 ## About me
 
+- **Aim:** optimize health, not just eat "healthy"
+- **Style:** minimalist. Few ingredients, little time in the kitchen
 - **Avoid:**
 - **Favorite meals:**
 - **Cooking time on weekdays:**
