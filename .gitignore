@@ -1,0 +1,18 @@
+# Obsidian per-device state (changes constantly; would cause sync conflicts)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/cache
+.trash/
+
+# Plugin data that may contain tokens or device-specific settings
+.obsidian/plugins/obsidian-git/data.json
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Never commit progress photos or raw health exports
+Private/
+*.heic
