@@ -25,4 +25,4 @@ Eat well without thinking about it: food I enjoy, planned once a week.
 
 ## How it works
 
-Each Sunday a new note goes in **Weeks**: the meal plan for the week, with the grocery list underneath. Meals come only from **Recipes**, which holds the 10–15 dishes I actually love.
+Meals come only from **Recipes**, which holds the 10–15 dishes I actually love.
