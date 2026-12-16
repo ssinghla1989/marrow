@@ -45,3 +45,12 @@ The weekly staples. Numbers are approximate, per typical serving.
 ## Flavor
 
 Garlic, onions, salsa or hot sauce, salt, pepper, one spice blend.
+
+## Supplements
+
+| Item | What it gives |
+|---|---|
+| Vitamin D3 | Bones, muscle function, immunity; hard to get enough from food alone |
+| Magnesium glycinate | Muscle and nerve function, sleep; a gentle, well-absorbed form |
+
+*Dose: check with a doctor, ideally after a vitamin D blood test.*
