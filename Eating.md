@@ -16,12 +16,17 @@ Eat well without thinking about it: food I enjoy, planned once a week.
 
 ## Principles
 
-1. Mostly whole foods. Little that comes in a crinkly bag.
-2. Protein at every meal.
-3. Plenty of plants, fiber and variety.
-4. Decide once a week, not three times a day.
-5. What's in the kitchen is what I eat, so the grocery list is the real diet.
-6. 80% on plan, enjoy the rest.
+1. **Shape the kitchen, not willpower.** No grab-and-eat snacks or problem foods at home or work. Little food on display; the rest needs cooking or reheating.
+2. **Simple, filling foods.** Potatoes, beans, lentils, oats, fruit, vegetables, eggs, yogurt, fish and fresh meat fill me up for fewer calories.
+3. **Protein and fiber at every meal.**
+4. **Starch from potatoes, oats and beans** more than bread and crackers. White flour rarely.
+5. **Enjoyable, not irresistible.** Food I like, but not engineered fat-sugar-salt combinations that blow past fullness.
+6. **A few dishes per meal, variety across the week.** Fruit with dinner instead of dessert.
+7. **Drinks without calories.** Water, black coffee, tea. At most one drink of alcohol.
+8. **Sleep, movement and calm are part of eating.** Tired and stressed means hungrier.
+9. **Decide meals ahead.** 80% on plan, enjoy the rest.
+
+*Sources: The Hungry Brain (Stephan Guyenet)*
 
 ## How it works
 
