@@ -1,9 +1,9 @@
 ---
 meal: [Dinner, Lunch]
-time: 5
+time: 45
 servings: 2
-protein: 52
-kcal: 450
+protein: 70
+kcal: 890
 status: Draft
 ---
 # Burrito Bowl
@@ -11,61 +11,78 @@ status: Draft
 > [!warning] Draft
 > Not yet approved.
 
-**Simple version · 5 min hands-on · 2 servings · ~52 g protein · ~450 kcal per serving**
+> [!info] From YouTube only
+> Ingredients and steps follow the linked videos. I only scaled quantities and converted them to metric (≈ = converted from cups or spoons). My own ideas are under **Suggestions**.
 
-▶ [Watch: Easy Chicken Burrito Bowl in the Air Fryer, EZ Eatery (English)](https://www.youtube.com/watch?v=QORU_Y4hYX8)
+## Simple version
 
-- 400 g boneless skinless chicken thighs, in strips
-- 5 g smoked paprika + 3 g salt
-- 1 can black beans, rinsed
-- 100 g salsa
-- 40 g shredded Mexican cheese
+*Spend With Pennies · 45 min · her full recipe (4 of her servings) = 2 big portions: dinner + tomorrow's lunch · ~70 g protein · ~890 kcal per portion, before toppings*
 
-1. Toss the chicken with the paprika and salt. Air-fry at 200 °C for 12–14 minutes until it reads 74 °C.
-2. Warm the beans for 1 minute in the microwave.
-3. Split the chicken, beans, salsa and cheese between two bowls. Pack one for tomorrow.
+▶ [Watch: Chicken Burrito Bowls, Spend With Pennies (English)](https://www.youtube.com/watch?v=NO_zE6vzEVA). Quantities from the written recipe on her site.
 
-## Full version
+### Ingredients
 
-*30 min · 2 servings: dinner + tomorrow's lunch · 62 g protein · ~730 kcal per serving. More ingredients, more flavor, for when you have time.*
+- 450 g boneless skinless chicken breasts or thighs, diced 1 cm
+- ≈28 g taco seasoning (1 packet, about 3 tbsp)
+- 15 ml olive oil (1 tbsp), divided
+- 1½ limes, divided
+- Rice: 480 ml water (2 cups); ≈185 g long-grain white rice (1 cup); 1 bay leaf; ≈1.5 g salt (¼ tsp); ≈4 tbsp fresh cilantro, chopped
+- Avocado-lime sauce: ≈240 g sour cream or plain Greek yogurt (1 cup); ½ medium avocado; salt to taste
+- Toppings as you like (she suggests black beans, pico de gallo, guacamole or avocado, peppers, lettuce, onions, jalapeños, olives)
 
-▶ [Watch: The $3 Healthy Burrito Bowl, Joshua Weissman (English)](https://www.youtube.com/watch?v=MTMQJwE4l0M). This version air-fries the chicken and cooks the rice in the pressure cooker.
+### Steps
+
+1. Rice: rinse it, then bring the rice, water, bay leaf and salt to a boil on medium-high. Turn to low, cover and cook 15 minutes. Rest covered 5 minutes, then stir in the cilantro and the juice of half a lime.
+2. Chicken: toss with the taco seasoning, half the oil and the juice of half a lime.
+3. Cook it in the rest of the oil in a skillet on medium-high until no pink remains.
+4. Sauce: blend the sour cream or yogurt, the juice of half a lime, the avocado and salt until smooth, adding water as needed. Chill.
+5. Divide the rice and chicken between the bowls, add toppings and drizzle with the sauce.
 
 ### Temperature
 
 | Cook | Time | Safe internal temp |
 |---|---|---|
-| Chicken: air fryer, 200 °C | 12–14 min, shake at 7 min | 74 °C in the thickest strip |
-| Rice: pressure cooker, medium | 1 whistle, then 10 min to settle | |
+| Skillet, medium-high | Until no pink remains | 74 °C |
 | Reheat lunch portion | Microwave 2 min, stir halfway | 74 °C: steaming hot all through |
+
+## Full version
+
+*Joshua Weissman · about 1 hour + 30 min marinating · ⅓ of the video's recipe = 2 of his 6 bowls · ~38 g protein · ~740 kcal per bowl, without the optional mayo*
+
+▶ [Watch: The $3 Healthy Burrito Bowl, Joshua Weissman (English)](https://www.youtube.com/watch?v=MTMQJwE4l0M)
 
 ### Ingredients
 
-- 400 g boneless skinless chicken thighs, cut in strips
-- 4 g smoked paprika
-- 2 g cumin powder
-- 2 g Kashmiri chili powder
-- 3 g salt
-- 10 ml extra-virgin olive oil
-- 15 ml lemon juice
-- 80 g basmati rice, rinsed, plus 120 ml water
-- 1 can black beans (425 g), rinsed and drained
-- 100 g frozen sweet corn
-- 100 g salsa
-- 40 g shredded Mexican cheese
-- 100 g whole-milk Greek yogurt, in place of sour cream
-- 60 g baby spinach
-- 5 g cilantro, chopped
+- Pickled red onion: ⅙ red onion, thinly sliced; 80 ml water; 80 ml white distilled vinegar; ≈3 g kosher salt (1 tsp)
+- Rice: ≈185 g long-grain white rice (1 cup); 240 ml water; ≈2½ tsp cilantro, chopped; ≈9 g butter (2 tsp, optional); zest and juice of ⅓ lime; salt
+- Chicken: ⅓ can chipotles in adobo (≈65 g); ≈2.5 g kosher salt; 1–2 garlic cloves, grated; 2 boneless skinless chicken thighs (≈225 g); oil or cooking spray
+- Black beans: 15 ml vegetable oil (1 tbsp); ⅓ white onion, diced; ⅓ serrano, sliced; ⅓ Roma tomato, chopped; salt; ⅓ can black beans (≈85 g drained); 80 ml chicken stock; 1–2 garlic cloves, chopped
+- Corn relish: 1⅓ ears corn; ⅔ jalapeño; ⅙ red onion, finely diced; ≈2½ tsp cilantro, chopped; salt and pepper; 5–10 ml white distilled vinegar
+- Spicy garlic mayo (optional): 80 ml mayonnaise; a pinch of onion powder; 2–3 garlic cloves, grated; ≈17 ml hot sauce; salt
+- To finish: ≈40 g grated Monterey Jack (optional); fresh cilantro
 
 ### Steps
 
-1. Put the rice and 120 ml water in the pressure cooker. Cook 1 whistle on medium, then let it settle 10 minutes.
-2. Meanwhile, toss the chicken with the paprika, cumin, chili powder, salt, oil and lemon juice.
-3. Air-fry the chicken at 200 °C for 12–14 minutes, shaking at 7 minutes, until it reads 74 °C.
-4. Warm the beans and corn together for 2 minutes in the microwave.
-5. Split everything into two bowls: spinach, rice, beans and corn, chicken, cheese, salsa, yogurt and cilantro.
-6. For tomorrow's lunch, pack the salsa, yogurt and spinach in a separate small box so they stay cold and crisp.
+1. Pickled onion: pour a hot brine of the water, vinegar and salt over the onion. Cool, then refrigerate.
+2. Rice: rinse until the water runs clear, cook with the water, then stir in the cilantro, butter, lime zest and juice, and salt.
+3. Chicken: drain the adobo liquid into a bowl, chop the chipotles and add them back with the salt and garlic. Marinate the thighs at least 30 minutes, or overnight.
+4. Sear in a hot oiled pan 2–3 minutes a side, then cook through to 74 °C, moving to a 190 °C oven if the outside chars too fast. Rest 5 minutes, then dice.
+5. Beans: sauté the onion, serrano and tomato in the oil until softening. Add the beans, stock and salt, boil, then simmer until the stock reduces by about a quarter. Stir in the garlic off the heat.
+6. Corn relish: char the corn and jalapeño over a flame. Cut the kernels off, peel and dice the jalapeño (seed it for milder heat), and toss with the onion and cilantro. Season with salt, pepper and vinegar.
+7. Mayo (optional): whisk everything together, season and chill.
+8. Assemble: rice, then chicken, relish, mayo, beans, pickled onion, cheese and cilantro.
 
-### Tip
+### Temperature
 
-Cook the rice first. The chicken and beans are ready in the time it takes the cooker to settle.
+| Cook | Time | Safe internal temp |
+|---|---|---|
+| Pan, then 190 °C oven if needed | 2–3 min a side, then until done | 74 °C |
+| Reheat lunch portion | Microwave 2 min, stir halfway | 74 °C: steaming hot all through |
+
+## Suggestions
+
+*My ideas, not from the videos.*
+
+- Most of the calories here are rice. Using half the rice saves about 170 kcal per portion.
+- You could cook the chicken in the air fryer at 200 °C until it reaches 74 °C, instead of the pan.
+- Your whole-milk Greek yogurt works for the sauce; Spend With Pennies already allows it.
