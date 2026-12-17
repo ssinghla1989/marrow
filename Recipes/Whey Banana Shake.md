@@ -1,44 +1,45 @@
 ---
 meal: [Pre-gym]
-time: 1
+time: 3
 servings: 1
-protein: 31
-kcal: 350
-status: Approved
+protein: 15
+kcal: 385
+status: Draft
 ---
 # Whey Banana Shake
 
-**Simple version · 1 min · 1 serving · ~31 g protein · ~350 kcal**
+> [!warning] Draft
+> Not yet approved.
 
-▶ [Watch: How to make a whey protein shake in a shaker, Simplify With Amri (Hindi)](https://www.youtube.com/watch?v=TgEjFOztODs)
+> [!info] From YouTube only
+> Ingredients and steps follow the linked videos. I only scaled quantities and converted them to metric (≈ = converted from cups or spoons). My own ideas are under **Suggestions**.
 
-- 25 g whey isolate
-- 250 ml whole milk
-- 1 banana, on the side
+## Simple version
 
-1. Shake the whey and milk in a shaker bottle for 20 seconds.
-2. Drink it with the banana.
+*Yellow Chili's · 3 min · the video's recipe (about 2 cups) · ~15 g protein · ~385 kcal with whole milk*
 
-## Full version
-
-*3 min · 1 serving · 30 g protein · ~320 kcal. More ingredients, more flavor, for when you have time.*
-
-▶ [Watch: Banana Protein Shake, Guru Mann (T-Series Health And Fitness)](https://www.youtube.com/watch?v=jMrHq8Ao6O8)
+▶ [Watch: Healthy Banana Protein Shake, Yellow Chili's (English)](https://www.youtube.com/watch?v=hcXRwtPvjSg)
 
 ### Ingredients
 
-- 25 g whey isolate
-- 1 banana (~120 g), ideally frozen in chunks
-- 200 ml whole milk
-- 3–4 ice cubes
+- 2 bananas, frozen
+- 240 ml milk (1 cup)
+- 3 ice cubes, or as needed
+- ≈6 g protein powder (2 tsp)
 
 ### Steps
 
-1. Pour the milk into the blender, then add the whey.
-2. Add the banana and ice.
-3. Blend 30–45 seconds until smooth.
-4. Drink 45–60 minutes before the gym.
+1. Put the milk, ice, frozen bananas and protein powder in the blender.
+2. Blend on high until smooth and creamy, pulsing if your blender has it.
+3. Pour into a glass. She optionally tops it with a banana slice or a pinch of cinnamon.
 
-### Tip
+## Full version
 
-Peel ripe bananas, halve them and freeze them in a bag. They make the shake thick and cold without much ice.
+*Not added yet: I haven't found a second video from a good creator whose full recipe I could read. Suggestions welcome.*
+
+## Suggestions
+
+*My ideas, not from the video.*
+
+- The video uses only 2 tsp of protein powder. A full 25–30 g scoop brings it to about 35 g protein.
+- One banana instead of two saves about 105 kcal before the gym.
