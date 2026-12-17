@@ -4,13 +4,10 @@ time: 30
 servings: 2
 protein: 55
 kcal: 450
-status: Draft
+status: Approved
 video: https://www.youtube.com/watch?v=RVU2gKEcpec
 ---
 # Chicken Curry
-
-> [!warning] Draft
-> Not yet approved.
 
 **30 min · 2 servings: dinner + tomorrow's lunch · 55 g protein · ~450 kcal per serving**
 

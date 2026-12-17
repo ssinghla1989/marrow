@@ -4,13 +4,10 @@ time: 10
 servings: 1
 protein: 40
 kcal: 360
-status: Draft
+status: Approved
 video: https://www.youtube.com/watch?v=Nw03gfWxKpo
 ---
 # Canned-Fish Chaat Wrap
-
-> [!warning] Draft
-> Not yet approved.
 
 **10 min, no cooking · 1 serving · 40 g protein · ~360 kcal**
 

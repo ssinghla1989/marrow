@@ -4,13 +4,10 @@ time: 30
 servings: 2
 protein: 46
 kcal: 370
-status: Draft
+status: Approved
 video: https://www.youtube.com/watch?v=aaq8rtX43ac
 ---
 # Keema Matar
-
-> [!warning] Draft
-> Not yet approved.
 
 **30 min · 2 servings: dinner + tomorrow's lunch · 46 g protein · ~370 kcal per serving** *(with ground goat; ground lamb is ~38 g and ~700 kcal)*
 

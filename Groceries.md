@@ -22,6 +22,7 @@ The weekly staples, by type of food, each with its restock amount and store. **T
 - [x] Shredded Mexican cheese — 450 g · Aldi
 - [x] Organic desi ghee — 500 g · Indian store
 - [x] Cottage cheese, whole milk — 2 × 450 g · Sprouts
+- [x] Mature cheddar — 450 g · Aldi
 
 ### Frozen
 
@@ -44,6 +45,8 @@ The weekly staples, by type of food, each with its restock amount and store. **T
 - [x] Cucumbers — 2 · Aldi
 - [x] Organic baby spinach — 450 g · Costco
 - [x] Sweet potatoes or potatoes — 2 kg · Aldi
+- [x] Green bell peppers — 3 · Aldi
+- [x] Sourdough bread — 1 loaf · Aldi
 
 ### Pantry
 
@@ -76,6 +79,7 @@ The weekly staples, by type of food, each with its restock amount and store. **T
 - [x] Green cardamom — 50 g · Indian store
 - [x] Saffron — 1 g · Indian store
 - [x] Smoked paprika — 50 g · Aldi
+- [x] Black pepper, ground — 50 g · Aldi
 
 ### Supplements
 

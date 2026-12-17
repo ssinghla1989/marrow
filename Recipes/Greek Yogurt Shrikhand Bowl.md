@@ -4,13 +4,10 @@ time: 5
 servings: 1
 protein: 26
 kcal: 365
-status: Draft
+status: Approved
 video: https://www.youtube.com/watch?v=82IVhUryEsU
 ---
 # Greek Yogurt Shrikhand Bowl
-
-> [!warning] Draft
-> Not yet approved.
 
 **5 min · 1 serving · 26 g protein · ~365 kcal**
 
