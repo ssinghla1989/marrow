@@ -4,12 +4,9 @@ time: 30
 servings: 2
 protein: 36
 kcal: 365
-status: Draft
+status: Approved
 ---
 # Chicken Curry
-
-> [!warning] Draft
-> Not yet approved.
 
 > [!info] From YouTube only
 > Ingredients and steps follow the linked videos. I only scaled quantities and converted them to metric (≈ = converted from cups or spoons). My own ideas are under **Suggestions**.

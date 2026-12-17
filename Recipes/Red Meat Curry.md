@@ -4,12 +4,9 @@ time: 45
 servings: 2
 protein: 37
 kcal: 395
-status: Draft
+status: Approved
 ---
 # Red Meat Curry (bone-in goat, pressure cooker)
-
-> [!warning] Draft
-> Not yet approved.
 
 > [!info] From YouTube only
 > Ingredients and steps follow the linked videos. I only scaled quantities and converted them to metric (≈ = converted from cups or spoons). My own ideas are under **Suggestions**.
