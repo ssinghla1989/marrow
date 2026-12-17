@@ -15,6 +15,8 @@ status: Draft
 
 ▶ [Watch: Sindhi Mutton Curry in the pressure cooker, Chef Ranveer Brar (Hindi)](https://www.youtube.com/watch?v=YYGK-8ixkH8)
 
+Short on time or ingredients? Use the [[#Lazy version]].
+
 ## Temperature
 
 | Cook | Time | Safe internal temp |
@@ -56,3 +58,17 @@ status: Draft
 ## Tip
 
 Marinate the goat the night before. The yogurt tenderizes it, and the evening cook becomes mostly waiting for whistles.
+
+## Lazy version
+
+*5 min hands-on · 2 servings · ~51 g protein · ~380 kcal per serving*
+
+- 700 g bone-in goat curry cut
+- 100 g whole-milk Greek yogurt
+- 20 g ginger-garlic paste
+- 6 g garam masala + 5 g Kashmiri chili powder
+- 6 g salt
+
+1. Put everything in the pressure cooker with 250 ml water and stir. No onion and no browning.
+2. Cook 6 whistles on medium and let the pressure drop. The meat should come off the bone easily; if not, do 1–2 more whistles.
+3. Pack half for tomorrow.

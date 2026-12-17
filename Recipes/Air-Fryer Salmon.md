@@ -15,6 +15,8 @@ status: Draft
 
 ▶ [Watch: South Indian Fish Fry in the air fryer, Chef Ranveer Brar (Smart Cooking by Philips, Hindi)](https://www.youtube.com/watch?v=wvrZi1ctk94). His masala works on salmon; wild salmon needs less time.
 
+Short on time or ingredients? Use the [[#Lazy version]].
+
 ## Temperature
 
 | Cook | Time | Safe internal temp |
@@ -47,4 +49,17 @@ status: Draft
 
 ## Tip
 
-Move a fillet from the freezer to the fridge the night before. Frozen salmon cooks unevenly.
+Move the fillets from the freezer to the fridge the night before; thawed salmon cooks more evenly. Forgot? Cook it from frozen as in the Lazy version.
+
+## Lazy version
+
+*2 min hands-on, cooks from frozen · 2 servings · ~46 g protein · ~330 kcal per serving*
+
+- 2 wild salmon fillets, frozen is fine
+- Avocado oil spray
+- 4 g tandoori masala + 2 g salt
+- 300 g frozen broccoli
+
+1. Spray the salmon and sprinkle it with the tandoori masala and salt. Put the broccoli around it.
+2. Air-fry at 200 °C: 12–15 minutes from frozen, 8–10 if thawed, until the thickest part reads 63 °C.
+3. Pack one fillet and half the broccoli for tomorrow.

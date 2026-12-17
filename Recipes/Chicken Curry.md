@@ -12,6 +12,8 @@ status: Approved
 
 ▶ [Watch: Cooker Wala Chicken Curry, Chef Ranveer Brar (Hindi)](https://www.youtube.com/watch?v=RVU2gKEcpec)
 
+Short on time or ingredients? Use the [[#Lazy version]].
+
 ## Temperature
 
 | Cook | Time | Safe internal temp |
@@ -52,3 +54,18 @@ status: Approved
 ## Tip
 
 Mix the marinade first and let it sit while the onions brown. Those 5 minutes are enough to flavor the chicken.
+
+## Lazy version
+
+*5 min hands-on · 2 servings · ~54 g protein · ~400 kcal per serving*
+
+- 500 g boneless skinless chicken thighs, in pieces
+- 100 g whole-milk Greek yogurt
+- 120 g crushed tomatoes
+- 15 g ginger-garlic paste
+- 6 g garam masala + 4 g Kashmiri chili powder
+- 5 g salt
+
+1. Put everything in the pressure cooker with 60 ml water and stir. No onion and no browning.
+2. Cook 1 whistle on medium, then let the pressure drop. It should reach 74 °C.
+3. Stir and pack half for tomorrow.

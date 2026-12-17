@@ -15,6 +15,8 @@ status: Draft
 
 ▶ [Watch: Moong Dal Khichdi, Chef Ranveer Brar (Hindi)](https://www.youtube.com/watch?v=ueKEyizRnu8). This version uses more dal and less rice, and adds paneer for protein.
 
+Short on time or ingredients? Use the [[#Lazy version]].
+
 ## Ingredients
 
 - 140 g yellow moong dal
@@ -45,3 +47,17 @@ status: Draft
 ## Tip
 
 Khichdi thickens as it cools, so pack the lunch portion a little looser than you'd eat it tonight.
+
+## Lazy version
+
+*5 min hands-on · 2 servings · ~42 g protein · ~740 kcal per serving*
+
+- 140 g yellow moong dal + 60 g basmati rice, rinsed
+- 150 g frozen mixed vegetables
+- 200 g paneer, cubed
+- 10 g desi ghee
+- 1 g turmeric + 5 g salt
+
+1. Put the dal, rice, vegetables, ghee, turmeric, salt and 750 ml water in the pressure cooker.
+2. Cook 3 whistles on medium and let the pressure drop.
+3. Stir in the paneer and pack half for tomorrow.

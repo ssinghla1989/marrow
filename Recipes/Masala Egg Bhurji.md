@@ -12,6 +12,8 @@ status: Approved
 
 ▶ [Watch: Egg Bhurji, Varun Inamdar (Get Curried, English)](https://www.youtube.com/watch?v=glUEnS8J84Q)
 
+Short on time or ingredients? Use the [[#Lazy version]].
+
 ## Temperature
 
 | Cook | Time | Safe internal temp |
@@ -46,3 +48,17 @@ status: Approved
 ## Tip
 
 Chop the onion, tomato and chili the night before and keep them in a box in the fridge. The morning cook then takes under 10 minutes.
+
+## Lazy version
+
+*5 min · 1 serving · ~25 g protein · ~340 kcal*
+
+- 4 eggs
+- 5 g desi ghee
+- 5 g ginger-garlic paste
+- 2 g garam masala
+- 2 g salt
+
+1. Whisk the eggs with the salt.
+2. Warm the ghee in a non-stick pan on medium. Stir in the ginger-garlic paste and garam masala for 20 seconds.
+3. Pour in the eggs and stir gently 3–4 minutes until fully set (71 °C, no runny egg).

@@ -12,6 +12,8 @@ status: Approved
 
 ▶ [Watch: Banana Protein Shake, Guru Mann (T-Series Health And Fitness)](https://www.youtube.com/watch?v=jMrHq8Ao6O8)
 
+Short on time or ingredients? Use the [[#Lazy version]].
+
 ## Ingredients
 
 - 25 g whey isolate
@@ -29,3 +31,14 @@ status: Approved
 ## Tip
 
 Peel ripe bananas, halve them and freeze them in a bag. They make the shake thick and cold without much ice.
+
+## Lazy version
+
+*1 min · 1 serving · ~31 g protein · ~350 kcal*
+
+- 25 g whey isolate
+- 250 ml whole milk
+- 1 banana, on the side
+
+1. Shake the whey and milk in a shaker bottle for 20 seconds.
+2. Drink it with the banana.

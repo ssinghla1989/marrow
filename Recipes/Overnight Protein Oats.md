@@ -12,6 +12,8 @@ status: Approved
 
 ▶ [Watch: Overnight Oats, Sanjeev Kapoor Khazana (Hindi/English)](https://www.youtube.com/watch?v=MK6b6dv5SUU). His version uses seeds and fruit; this one adds whey for protein.
 
+Short on time or ingredients? Use the [[#Lazy version]].
+
 ## Ingredients
 
 - 40 g rolled oats
@@ -31,3 +33,14 @@ status: Approved
 ## Tip
 
 Make two jars at a time. They keep 2 days in the fridge, which fits your 2-day rule.
+
+## Lazy version
+
+*2 min + overnight · 1 serving · ~35 g protein · ~390 kcal*
+
+- 40 g rolled oats
+- 25 g whey isolate
+- 200 ml whole milk
+
+1. Shake everything in a jar with the lid on.
+2. Refrigerate overnight. Eat cold.

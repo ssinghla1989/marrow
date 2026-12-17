@@ -12,6 +12,8 @@ status: Approved
 
 ▶ [Watch: Tuna Kati Roll, Tasty Nibbles (English)](https://www.youtube.com/watch?v=Nw03gfWxKpo). A canned-fish brand's channel: no well-known creator has this exact dish.
 
+Short on time or ingredients? Use the [[#Lazy version]].
+
 ## Temperature
 
 | Cook | Time | Safe temp |
@@ -44,3 +46,16 @@ status: Approved
 ## Tip
 
 Keep the filling apart from the tortilla until you eat, so the wrap doesn't go soggy.
+
+## Lazy version
+
+*3 min · 1 serving · ~37 g protein · ~300 kcal*
+
+- 1 can or pouch of wild salmon or tuna, drained
+- 50 g whole-milk Greek yogurt
+- 2 g chaat masala
+- A squeeze of lemon
+- 1 tortilla, or skip it and eat with cucumber
+
+1. Mix the fish, yogurt, chaat masala and lemon in your lunch box.
+2. Roll it in the tortilla at lunch, or eat it with a fork.

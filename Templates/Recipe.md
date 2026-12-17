@@ -15,6 +15,8 @@ status: Draft
 
 ▶ [Watch on YouTube](https://www.youtube.com/)
 
+Short on time or ingredients? Use the [[#Lazy version]].
+
 ## Temperature
 
 | Cook | Time | Safe internal temp |
@@ -31,3 +33,10 @@ status: Draft
 
 ## Tip
 
+## Lazy version
+
+*— min · — g protein · ~— kcal*
+
+- 
+
+1. 

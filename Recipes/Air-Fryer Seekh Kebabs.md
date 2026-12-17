@@ -15,6 +15,8 @@ status: Draft
 
 ▶ [Watch: Chicken Seekh Kebab Roll in the air fryer, Smita Deo (Get Curried, English)](https://www.youtube.com/watch?v=Xgn2ciDuYTk). The same method works with goat or lamb mince.
 
+Short on time or ingredients? Use the [[#Lazy version]].
+
 ## Temperature
 
 | Cook | Time | Safe internal temp |
@@ -53,3 +55,17 @@ status: Draft
 ## Tip
 
 Squeeze the grated onion hard in your fist. Wet onion makes the kebabs fall apart.
+
+## Lazy version
+
+*5 min hands-on · 2 servings · ~50 g protein · ~320 kcal per serving (goat)*
+
+- 500 g ground goat or lamb
+- 15 g ginger-garlic paste
+- 6 g garam masala
+- 2 g chaat masala
+- 5 g salt
+
+1. Mix everything and shape 6 flat patties. No skewers, onion or herbs needed.
+2. Air-fry at 200 °C for 10 minutes, flipping at 5, until the middle reads 71 °C.
+3. Pack 3 for tomorrow's lunch.

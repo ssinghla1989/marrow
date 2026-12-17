@@ -15,6 +15,8 @@ status: Draft
 
 ▶ [Watch: Street Style Egg Chaat, Kabita's Kitchen (Hindi)](https://www.youtube.com/watch?v=hKFOLLmK1gM). She pan-fries the eggs in butter; this version skips the frying.
 
+Short on time or ingredients? Use the [[#Lazy version]].
+
 ## Temperature
 
 | Cook | Time | Safe internal temp |
@@ -44,3 +46,14 @@ status: Draft
 ## Tip
 
 Boil 8 eggs at once and keep the extra 4 in the fridge for the next day. That's within your 2-day rule.
+
+## Lazy version
+
+*12 min, mostly waiting · 1 serving · ~25 g protein · ~290 kcal*
+
+- 4 eggs
+- 2 g chaat masala
+- A squeeze of lemon
+
+1. Boil the eggs 10–11 minutes until the yolks are fully set, then cool and peel.
+2. Halve them and sprinkle with the chaat masala and lemon.

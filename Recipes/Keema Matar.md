@@ -12,6 +12,8 @@ status: Approved
 
 ▶ [Watch: Dhaba Style Keema Matar, Spice Eats (English)](https://www.youtube.com/watch?v=aaq8rtX43ac). Uses goat mince; this version is cooked in the pressure cooker to save time.
 
+Short on time or ingredients? Use the [[#Lazy version]].
+
 ## Temperature
 
 | Cook | Time | Safe internal temp |
@@ -52,3 +54,18 @@ status: Approved
 ## Tip
 
 Ask the Indian store to mince the goat twice. Double-minced keema cooks faster and stays soft.
+
+## Lazy version
+
+*5 min hands-on · 2 servings · ~45 g protein · ~340 kcal per serving*
+
+- 400 g ground goat or lamb
+- 150 g frozen peas
+- 120 g crushed tomatoes
+- 15 g ginger-garlic paste
+- 6 g garam masala
+- 5 g salt
+
+1. In the open pressure cooker on high, brown the meat with the ginger-garlic paste for 5 minutes, breaking it up, until no pink is left.
+2. Add the garam masala, salt, crushed tomatoes, peas and 50 ml water.
+3. Close and cook 1 whistle on medium, then let the pressure drop. It should be at least 71 °C. Pack half for tomorrow.

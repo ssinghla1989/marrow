@@ -15,6 +15,8 @@ status: Draft
 
 ▶ [Watch: The $3 Healthy Burrito Bowl, Joshua Weissman (English)](https://www.youtube.com/watch?v=MTMQJwE4l0M). This version air-fries the chicken and cooks the rice in the pressure cooker.
 
+Short on time or ingredients? Use the [[#Lazy version]].
+
 ## Temperature
 
 | Cook | Time | Safe internal temp |
@@ -53,3 +55,17 @@ status: Draft
 ## Tip
 
 Cook the rice first. The chicken and beans are ready in the time it takes the cooker to settle.
+
+## Lazy version
+
+*5 min hands-on · 2 servings · ~52 g protein · ~450 kcal per serving*
+
+- 400 g boneless skinless chicken thighs, in strips
+- 5 g smoked paprika + 3 g salt
+- 1 can black beans, rinsed
+- 100 g salsa
+- 40 g shredded Mexican cheese
+
+1. Toss the chicken with the paprika and salt. Air-fry at 200 °C for 12–14 minutes until it reads 74 °C.
+2. Warm the beans for 1 minute in the microwave.
+3. Split the chicken, beans, salsa and cheese between two bowls. Pack one for tomorrow.

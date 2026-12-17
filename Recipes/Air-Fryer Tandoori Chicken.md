@@ -12,6 +12,8 @@ status: Approved
 
 ▶ [Watch: Chicken Tandoori, Chef Kunal Kapur (Hindi/English)](https://www.youtube.com/shorts/jncvIG1FY5g). For the marinade; use the air-fryer temperatures below.
 
+Short on time or ingredients? Use the [[#Lazy version]].
+
 ## Temperature
 
 | Cook | Time | Safe internal temp |
@@ -45,3 +47,17 @@ status: Approved
 ## Tip
 
 Marinate the night before in a zip bag. Dinner is then 20 minutes, almost all of it hands-off.
+
+## Lazy version
+
+*5 min hands-on, no marinating · 2 servings · ~44 g protein · ~340 kcal per serving*
+
+- 400 g boneless skinless chicken thighs
+- 50 g whole-milk Greek yogurt
+- 8 g tandoori masala
+- 3 g salt
+- Avocado oil spray
+
+1. Mix the yogurt, tandoori masala and salt, and toss the chicken in it. No need to marinate.
+2. Spray the basket and air-fry at 200 °C for 15–18 minutes, flipping halfway, until the thickest piece reads 74 °C.
+3. Pack half for tomorrow's lunch.
