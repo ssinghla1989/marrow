@@ -1,9 +1,9 @@
 ---
 meal: [Dinner, Lunch]
-time: 5
+time: 45
 servings: 2
-protein: 51
-kcal: 380
+protein: 37
+kcal: 395
 status: Draft
 ---
 # Red Meat Curry (bone-in goat, pressure cooker)
@@ -11,64 +11,101 @@ status: Draft
 > [!warning] Draft
 > Not yet approved.
 
-**Simple version · 5 min hands-on · 2 servings · ~51 g protein · ~380 kcal per serving**
+> [!info] From YouTube only
+> Ingredients and steps follow the linked videos. I only scaled quantities and converted them to metric (≈ = converted from cups or spoons). My own ideas are under **Suggestions**.
 
-▶ [Watch: Dahi Wala Gosht: mutton curry with just 5 ingredients, Chef Ranveer Brar (Hindi)](https://www.youtube.com/watch?v=GL3qgBGjSYU)
+## Simple version
 
-- 700 g bone-in goat curry cut
-- 100 g whole-milk Greek yogurt
-- 20 g ginger-garlic paste
-- 6 g garam masala + 5 g Kashmiri chili powder
-- 6 g salt
-
-1. Put everything in the pressure cooker with 250 ml water and stir. No onion and no browning.
-2. Cook 6 whistles on medium and let the pressure drop. The meat should come off the bone easily; if not, do 1–2 more whistles.
-3. Pack half for tomorrow.
-
-## Full version
-
-*50 min, about 15 of it hands-on · 2 servings: dinner + tomorrow's lunch · 52 g protein · ~425 kcal per serving. More ingredients, more flavor, for when you have time.*
+*Chef Ranveer Brar · 40–45 min · ½ of the video's recipe = dinner + tomorrow's lunch · ~37 g protein · ~395 kcal per serving*
 
 ▶ [Watch: Sindhi Mutton Curry in the pressure cooker, Chef Ranveer Brar (Hindi)](https://www.youtube.com/watch?v=YYGK-8ixkH8)
+
+### Ingredients
+
+- 30 ml oil (⅛ cup)
+- 2–3 cloves
+- ≈1 g black peppercorns (½ tsp)
+- 1–2 each black and green cardamom
+- 1–2 bay leaves
+- 1 large onion, chopped
+- Salt to taste
+- 500 g mutton (goat) with bones
+- 1–1½ tbsp fresh coriander leaves, roughly chopped
+- ≈1.5 g turmeric (½ tsp)
+- ≈4 g Degi red chili powder (½ tbsp)
+- ≈6 g coriander powder (¾ tbsp)
+- 1½ large tomatoes, finely chopped
+- 2 large tomatoes, pureed
+- 30 ml water (2 tbsp)
+- 1–2 green chilies, roughly chopped
+- ½ tbsp tender coriander stems, finely chopped
+- ≈1.5 g kasuri methi, crushed (½ heaped tbsp)
+
+### Steps
+
+1. Heat the oil in the pressure cooker. Add the whole spices, onion and salt and sauté 3–4 minutes until golden.
+2. Add the mutton and coriander leaves and sauté about a minute.
+3. Stir in the turmeric, chili powder and coriander powder and cook about a minute.
+4. Add the chopped tomatoes, salt and tomato puree and cook until oil separates.
+5. Add the water and green chilies. Close and cook 7–8 whistles until the mutton is tender.
+6. Stir in the coriander stems, then the crushed kasuri methi. Serve hot with roti.
 
 ### Temperature
 
 | Cook | Time | Safe internal temp |
 |---|---|---|
-| Pressure cooker, medium heat | 5–6 whistles, then let the pressure drop by itself (~10 min) | Done when the meat comes off the bone easily; well above 71 °C |
+| Pressure cooker | 7–8 whistles | Meat tender and off the bone; well above 71 °C |
 | Reheat lunch portion | Microwave 2 min, stir halfway | 74 °C: steaming hot all through |
+
+## Full version
+
+*Chef Ranveer Brar · 45–50 min · the video's recipe (600 g, 2 servings) · ~51 g protein · ~760 kcal per serving*
+
+▶ [Watch: Dahi Wala Gosht, Chef Ranveer Brar (Hindi)](https://www.youtube.com/watch?v=GL3qgBGjSYU)
 
 ### Ingredients
 
-- 700 g bone-in goat curry cut (about 450 g meat)
-- 100 g whole-milk Greek yogurt
-- 20 g ginger-garlic paste
-- 200 g red onion, thinly sliced
-- 150 g Roma tomatoes (2), chopped
-- 2 green chilies, slit
-- 15 g desi ghee
-- 2 g cumin seeds
-- 3 green cardamom pods, lightly crushed
-- 1 g turmeric
-- 5 g Kashmiri chili powder
-- 6 g coriander powder
-- 3 g garam masala
-- 2 g kasuri methi
-- 6 g salt
-- 250 ml water
-- 5 g cilantro, chopped
+- Coarse paste: 5 cm ginger, 2 green chilies, 10–12 garlic cloves, salt
+- 60–75 g ghee (4–5 tbsp)
+- 2–3 cloves, 2 black cardamom, 5–6 black peppercorns, 2 bay leaves
+- 3 medium onions, sliced
+- 600 g bone-in mutton (goat) curry cut
+- 2–4 dried red chilies
+- 1 tbsp coriander stems, chopped
+- A pinch of asafoetida (optional)
+- ≈2 g coriander powder (1 tsp, optional)
+- ≈360 g curd, beaten (1½ cups)
+- 360 ml water (1½ cups)
+- 1 tbsp mint, chopped
+- 2 tbsp coriander leaves, chopped
+- ≈1 g sugar (¼ tsp)
+- ¾ tsp of his prepared masala (below)
+- 2–3 tbsp cashew paste
+- Masala: 12–15 black peppercorns, 3 black cardamom, 6–7 green cardamom, ½ tsp fennel seeds, salt
+- To garnish: a coriander sprig
 
 ### Steps
 
-1. Mix the goat with the yogurt, ginger-garlic paste, turmeric, chili powder, coriander powder and salt. Leave 15 minutes, or overnight in the fridge.
-2. Heat the ghee in the open pressure cooker on medium. Add the cumin seeds and cardamom and let them sizzle for 30 seconds.
-3. Add the onion and cook 6–8 minutes until golden brown.
-4. Add the tomatoes and green chilies and cook 3 minutes.
-5. Turn the heat up, add the goat with all its marinade and cook 5 minutes, stirring.
-6. Add the water. Close the lid and cook 5–6 whistles on medium. Let the pressure drop by itself.
-7. Check the meat comes off the bone easily. If not, cook 1–2 more whistles.
-8. Stir in the kasuri methi, garam masala and cilantro. Pack half for tomorrow.
+1. Masala: dry-roast the peppercorns, cardamoms, fennel and salt on low until fragrant, then grind fine.
+2. Pound the ginger, chilies, garlic and salt into a coarse paste.
+3. Heat the ghee and bloom the whole spices. Add the onions and sauté, then the mutton, the paste and salt.
+4. Add the dried chilies, coriander stems, asafoetida and coriander powder and sauté.
+5. Stir in the curd on medium heat, then add the water.
+6. Move everything to the pressure cooker and cook 5–6 whistles.
+7. Off the heat, open and stir in the mint, coriander leaves and sugar, then the prepared masala.
+8. Back on the heat, add the cashew paste, bring to a quick boil and take it off.
+9. Garnish with coriander and serve hot.
 
-### Tip
+### Temperature
 
-Marinate the goat the night before. The yogurt tenderizes it, and the evening cook becomes mostly waiting for whistles.
+| Cook | Time | Safe internal temp |
+|---|---|---|
+| Pressure cooker | 5–6 whistles | Meat tender and off the bone; well above 71 °C |
+| Reheat lunch portion | Microwave 2 min, stir halfway | 74 °C: steaming hot all through |
+
+## Suggestions
+
+*My ideas, not from the videos.*
+
+- Dahi Wala Gosht uses 60–75 g ghee for 2 servings. Halving it saves about 300 kcal per serving.
+- Marinate the goat the night before to cut evening time; neither video requires it.
