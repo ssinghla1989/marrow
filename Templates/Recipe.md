@@ -37,6 +37,8 @@ Short on time or ingredients? Use the [[#Lazy version]].
 
 *— min · — g protein · ~— kcal*
 
+▶ [Watch on YouTube](https://www.youtube.com/)
+
 - 
 
 1. 

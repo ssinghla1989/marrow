@@ -63,6 +63,8 @@ Marinate the goat the night before. The yogurt tenderizes it, and the evening co
 
 *5 min hands-on · 2 servings · ~51 g protein · ~380 kcal per serving*
 
+▶ [Watch: Dahi Wala Gosht: mutton curry with just 5 ingredients, Chef Ranveer Brar (Hindi)](https://www.youtube.com/watch?v=GL3qgBGjSYU)
+
 - 700 g bone-in goat curry cut
 - 100 g whole-milk Greek yogurt
 - 20 g ginger-garlic paste

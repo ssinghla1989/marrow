@@ -52,6 +52,8 @@ Khichdi thickens as it cools, so pack the lunch portion a little looser than you
 
 *5 min hands-on · 2 servings · ~42 g protein · ~740 kcal per serving*
 
+▶ [Watch: Moong Dal Khichdi, Hebbars Kitchen (English captions)](https://www.youtube.com/watch?v=BwNergMA9WA)
+
 - 140 g yellow moong dal + 60 g basmati rice, rinsed
 - 150 g frozen mixed vegetables
 - 200 g paneer, cubed

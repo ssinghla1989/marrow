@@ -60,6 +60,8 @@ Squeeze the grated onion hard in your fist. Wet onion makes the kebabs fall apar
 
 *5 min hands-on · 2 servings · ~50 g protein · ~320 kcal per serving (goat)*
 
+▶ [Watch: Juicy Kofta Kebabs in 15 Minutes in the air fryer, no skewers, Mikey Conquers the Kitchen (English)](https://www.youtube.com/watch?v=ehYZrgCRD60)
+
 - 500 g ground goat or lamb
 - 15 g ginger-garlic paste
 - 6 g garam masala

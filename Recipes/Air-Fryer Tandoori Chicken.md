@@ -52,6 +52,8 @@ Marinate the night before in a zip bag. Dinner is then 20 minutes, almost all of
 
 *5 min hands-on, no marinating · 2 servings · ~44 g protein · ~340 kcal per serving*
 
+▶ [Watch: Air Fryer Tandoori Chicken, 450 g boneless, GYM KA KEEDA (Hindi)](https://www.youtube.com/shorts/s6CF68sY6Eo)
+
 - 400 g boneless skinless chicken thighs
 - 50 g whole-milk Greek yogurt
 - 8 g tandoori masala

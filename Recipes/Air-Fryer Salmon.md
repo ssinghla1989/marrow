@@ -55,6 +55,8 @@ Move the fillets from the freezer to the fridge the night before; thawed salmon 
 
 *2 min hands-on, cooks from frozen · 2 servings · ~46 g protein · ~330 kcal per serving*
 
+▶ [Watch: Air Fryer Salmon, Fresh or Frozen, Detoxinista (English)](https://www.youtube.com/watch?v=Bow-Hgh01P0)
+
 - 2 wild salmon fillets, frozen is fine
 - Avocado oil spray
 - 4 g tandoori masala + 2 g salt

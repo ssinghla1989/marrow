@@ -42,6 +42,8 @@ For a lighter pre-gym snack, make one toast: about 16 g protein and ~280 kcal.
 
 *2 min hands-on · 1 serving (2 toasts) · ~30 g protein · ~520 kcal*
 
+▶ [Watch: Cheese Chilli Toast in the Air Fryer, Saumya Anil (English)](https://www.youtube.com/watch?v=DlOTJ0ikzug)
+
 - 2 slices sourdough
 - 100 g whole-milk cottage cheese
 - 40 g mature cheddar, grated

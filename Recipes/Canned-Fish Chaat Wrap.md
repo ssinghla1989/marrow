@@ -51,6 +51,8 @@ Keep the filling apart from the tortilla until you eat, so the wrap doesn't go s
 
 *3 min · 1 serving · ~37 g protein · ~300 kcal*
 
+▶ [Watch: High-Protein Tuna (No) Mayo, Nomadette Eats (English)](https://www.youtube.com/shorts/SvitkQwB48k)
+
 - 1 can or pouch of wild salmon or tuna, drained
 - 50 g whole-milk Greek yogurt
 - 2 g chaat masala

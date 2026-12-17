@@ -38,6 +38,8 @@ Make two jars at a time. They keep 2 days in the fridge, which fits your 2-day r
 
 *2 min + overnight · 1 serving · ~35 g protein · ~390 kcal*
 
+▶ [Watch: Easy 3-Ingredient Overnight Oats with Extra Protein, Cuisine and Travel (English)](https://www.youtube.com/watch?v=6-khcr9MPyI)
+
 - 40 g rolled oats
 - 25 g whey isolate
 - 200 ml whole milk

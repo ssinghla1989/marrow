@@ -59,6 +59,8 @@ Mix the marinade first and let it sit while the onions brown. Those 5 minutes ar
 
 *5 min hands-on · 2 servings · ~54 g protein · ~400 kcal per serving*
 
+▶ [Watch: Chicken Curry for Bachelors, Spice Eats (English)](https://www.youtube.com/watch?v=jwyge5daKUQ)
+
 - 500 g boneless skinless chicken thighs, in pieces
 - 100 g whole-milk Greek yogurt
 - 120 g crushed tomatoes

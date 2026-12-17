@@ -59,6 +59,8 @@ Ask the Indian store to mince the goat twice. Double-minced keema cooks faster a
 
 *5 min hands-on · 2 servings · ~45 g protein · ~340 kcal per serving*
 
+▶ [Watch: Keema Matar in the pressure cooker, Yasmin's Cooking (English)](https://www.youtube.com/watch?v=2c0QhkVNKZQ)
+
 - 400 g ground goat or lamb
 - 150 g frozen peas
 - 120 g crushed tomatoes

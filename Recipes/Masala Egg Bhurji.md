@@ -53,6 +53,8 @@ Chop the onion, tomato and chili the night before and keep them in a box in the 
 
 *5 min · 1 serving · ~25 g protein · ~340 kcal*
 
+▶ [Watch: Quick Egg Bhurji, FaTaFat Flavour Rasoi (Hindi)](https://www.youtube.com/watch?v=RQ_3N_xOvkw)
+
 - 4 eggs
 - 5 g desi ghee
 - 5 g ginger-garlic paste

@@ -36,6 +36,8 @@ Classic shrikhand needs curd hung overnight and saffron soaked in milk. Greek yo
 
 *1 min · 1 serving · ~23 g protein · ~275 kcal*
 
+▶ [Watch: Instant Shrikhand with Greek Yogurt, Spice Up the Curry (English)](https://www.youtube.com/watch?v=PQBLr5Xx5Rc)
+
 - 250 g whole-milk Greek yogurt
 - 10 g honey
 

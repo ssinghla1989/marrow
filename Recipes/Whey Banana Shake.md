@@ -36,6 +36,8 @@ Peel ripe bananas, halve them and freeze them in a bag. They make the shake thic
 
 *1 min · 1 serving · ~31 g protein · ~350 kcal*
 
+▶ [Watch: How to make a whey protein shake in a shaker, Simplify With Amri (Hindi)](https://www.youtube.com/watch?v=TgEjFOztODs)
+
 - 25 g whey isolate
 - 250 ml whole milk
 - 1 banana, on the side

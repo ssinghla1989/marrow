@@ -51,6 +51,8 @@ Boil 8 eggs at once and keep the extra 4 in the fridge for the next day. That's 
 
 *12 min, mostly waiting · 1 serving · ~25 g protein · ~290 kcal*
 
+▶ [Watch: Egg Chaat with boiled eggs, Jinoo's Kitchen (English)](https://www.youtube.com/watch?v=JRMmOmAw_II)
+
 - 4 eggs
 - 2 g chaat masala
 - A squeeze of lemon

@@ -60,6 +60,8 @@ Cook the rice first. The chicken and beans are ready in the time it takes the co
 
 *5 min hands-on · 2 servings · ~52 g protein · ~450 kcal per serving*
 
+▶ [Watch: Easy Chicken Burrito Bowl in the Air Fryer, EZ Eatery (English)](https://www.youtube.com/watch?v=QORU_Y4hYX8)
+
 - 400 g boneless skinless chicken thighs, in strips
 - 5 g smoked paprika + 3 g salt
 - 1 can black beans, rinsed
