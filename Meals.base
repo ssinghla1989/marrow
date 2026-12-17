@@ -1,0 +1,74 @@
+filters:
+  and:
+    - file.inFolder("Recipes")
+
+properties:
+  file.name:
+    displayName: Recipe
+  meal:
+    displayName: Meal
+  time:
+    displayName: Min
+  servings:
+    displayName: Serves
+  protein:
+    displayName: Protein (g)
+  kcal:
+    displayName: kcal
+  status:
+    displayName: Status
+
+views:
+  - type: table
+    name: All
+    order:
+      - file.name
+      - meal
+      - time
+      - protein
+      - kcal
+      - status
+  - type: table
+    name: Breakfast
+    filters:
+      and:
+        - meal.contains("Breakfast")
+    order:
+      - file.name
+      - time
+      - protein
+      - kcal
+      - status
+  - type: table
+    name: Lunch
+    filters:
+      and:
+        - meal.contains("Lunch")
+    order:
+      - file.name
+      - time
+      - protein
+      - kcal
+      - status
+  - type: table
+    name: Pre-gym
+    filters:
+      and:
+        - meal.contains("Pre-gym")
+    order:
+      - file.name
+      - time
+      - protein
+      - kcal
+      - status
+  - type: table
+    name: Dinner
+    filters:
+      and:
+        - meal.contains("Dinner")
+    order:
+      - file.name
+      - time
+      - protein
+      - kcal
+      - status

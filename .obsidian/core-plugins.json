@@ -6,5 +6,7 @@
   "page-preview",
   "command-palette",
   "outline",
-  "file-recovery"
+  "file-recovery",
+  "bases",
+  "templates"
 ]

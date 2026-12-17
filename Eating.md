@@ -31,3 +31,5 @@ Eat well without thinking about it: food I enjoy, planned once a week.
 ## How it works
 
 Meals come only from **Recipes**, which holds the 10–15 dishes I actually love.
+
+Browse them by meal in [[Meals.base|Meals]]: tabs for Breakfast, Lunch, Pre-gym and Dinner. Each recipe is **Draft** until I approve it.
