@@ -5,7 +5,6 @@ servings: 2
 protein: 55
 kcal: 450
 status: Approved
-video: https://www.youtube.com/watch?v=RVU2gKEcpec
 ---
 # Chicken Curry
 

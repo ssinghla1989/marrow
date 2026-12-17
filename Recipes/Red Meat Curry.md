@@ -5,7 +5,6 @@ servings: 2
 protein: 52
 kcal: 425
 status: Draft
-video: https://www.youtube.com/watch?v=YYGK-8ixkH8
 ---
 # Red Meat Curry (bone-in goat, pressure cooker)
 

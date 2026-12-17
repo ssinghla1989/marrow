@@ -5,7 +5,6 @@ servings: 2
 protein: 62
 kcal: 730
 status: Draft
-video: https://www.youtube.com/watch?v=MTMQJwE4l0M
 ---
 # Burrito Bowl
 

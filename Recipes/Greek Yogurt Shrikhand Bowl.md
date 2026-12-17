@@ -5,7 +5,6 @@ servings: 1
 protein: 26
 kcal: 365
 status: Approved
-video: https://www.youtube.com/watch?v=82IVhUryEsU
 ---
 # Greek Yogurt Shrikhand Bowl
 

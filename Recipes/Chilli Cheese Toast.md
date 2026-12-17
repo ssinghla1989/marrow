@@ -5,7 +5,6 @@ servings: 1
 protein: 31
 kcal: 560
 status: Draft
-video: https://www.youtube.com/shorts/wvvVIXu_3-k
 ---
 # Chilli Cheese Toast
 

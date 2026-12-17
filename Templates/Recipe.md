@@ -5,7 +5,6 @@ servings:
 protein:
 kcal:
 status: Draft
-video:
 ---
 # {{title}}
 

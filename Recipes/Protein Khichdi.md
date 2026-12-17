@@ -5,7 +5,6 @@ servings: 2
 protein: 42
 kcal: 755
 status: Draft
-video: https://www.youtube.com/watch?v=ueKEyizRnu8
 ---
 # Protein Khichdi
 

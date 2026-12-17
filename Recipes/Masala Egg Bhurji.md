@@ -5,7 +5,6 @@ servings: 1
 protein: 34
 kcal: 500
 status: Approved
-video: https://www.youtube.com/watch?v=glUEnS8J84Q
 ---
 # Masala Egg Bhurji
 

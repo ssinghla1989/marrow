@@ -5,13 +5,12 @@ servings: 1
 protein: 30
 kcal: 320
 status: Approved
-video: https://www.youtube.com/watch?v=hcXRwtPvjSg
 ---
 # Whey Banana Shake
 
 **3 min · 1 serving · 30 g protein · ~320 kcal**
 
-▶ [Watch: Banana Protein Shake (Yellow Chilis, English)](https://www.youtube.com/watch?v=hcXRwtPvjSg)
+▶ [Watch: Banana Protein Shake, Guru Mann (T-Series Health And Fitness)](https://www.youtube.com/watch?v=jMrHq8Ao6O8)
 
 ## Ingredients
 

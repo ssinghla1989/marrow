@@ -5,13 +5,12 @@ servings: 1
 protein: 36
 kcal: 440
 status: Approved
-video: https://www.youtube.com/watch?v=zqy31_L6i9k
 ---
 # Overnight Protein Oats
 
 **5 min + overnight · 1 serving · 36 g protein · ~440 kcal**
 
-▶ [Watch: Easy, High Protein Overnight Oats (English)](https://www.youtube.com/watch?v=zqy31_L6i9k)
+▶ [Watch: Overnight Oats, Sanjeev Kapoor Khazana (Hindi/English)](https://www.youtube.com/watch?v=MK6b6dv5SUU). His version uses seeds and fruit; this one adds whey for protein.
 
 ## Ingredients
 

@@ -5,7 +5,6 @@ servings: 2
 protein: 56
 kcal: 375
 status: Draft
-video: https://www.youtube.com/watch?v=Xgn2ciDuYTk
 ---
 # Air-Fryer Seekh Kebabs
 

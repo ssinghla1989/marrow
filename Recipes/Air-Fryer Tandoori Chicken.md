@@ -5,7 +5,6 @@ servings: 2
 protein: 44
 kcal: 350
 status: Approved
-video: https://www.youtube.com/shorts/jncvIG1FY5g
 ---
 # Air-Fryer Tandoori Chicken
 

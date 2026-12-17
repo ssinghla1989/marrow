@@ -5,7 +5,6 @@ servings: 1
 protein: 25
 kcal: 310
 status: Draft
-video: https://www.youtube.com/watch?v=hKFOLLmK1gM
 ---
 # Boiled-Egg Chaat
 

@@ -5,7 +5,6 @@ servings: 1
 protein: 40
 kcal: 360
 status: Approved
-video: https://www.youtube.com/watch?v=Nw03gfWxKpo
 ---
 # Canned-Fish Chaat Wrap
 

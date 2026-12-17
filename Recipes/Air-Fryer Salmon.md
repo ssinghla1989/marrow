@@ -5,7 +5,6 @@ servings: 2
 protein: 50
 kcal: 360
 status: Draft
-video: https://www.youtube.com/watch?v=wvrZi1ctk94
 ---
 # Air-Fryer Salmon
 
@@ -14,7 +13,7 @@ video: https://www.youtube.com/watch?v=wvrZi1ctk94
 
 **20 min · 2 servings: dinner + tomorrow's lunch · 50 g protein · ~360 kcal per serving, with broccoli**
 
-▶ [Watch: Air Fryer Fish Fry, Chef Ranveer Brar (Hindi)](https://www.youtube.com/watch?v=wvrZi1ctk94). His masala works on salmon; wild salmon needs less time.
+▶ [Watch: South Indian Fish Fry in the air fryer, Chef Ranveer Brar (Smart Cooking by Philips, Hindi)](https://www.youtube.com/watch?v=wvrZi1ctk94). His masala works on salmon; wild salmon needs less time.
 
 ## Temperature
 

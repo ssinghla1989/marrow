@@ -5,7 +5,6 @@ servings: 2
 protein: 46
 kcal: 370
 status: Approved
-video: https://www.youtube.com/watch?v=aaq8rtX43ac
 ---
 # Keema Matar
 
