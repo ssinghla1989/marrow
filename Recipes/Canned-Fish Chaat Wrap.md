@@ -1,12 +1,50 @@
 ---
 meal: [Lunch]
-time:
-servings:
-protein:
-kcal:
-status: To write
-video:
+time: 10
+servings: 1
+protein: 40
+kcal: 360
+status: Draft
+video: https://www.youtube.com/watch?v=Nw03gfWxKpo
 ---
 # Canned-Fish Chaat Wrap
 
-*Recipe to come.*
+> [!warning] Draft
+> Not yet approved.
+
+**10 min, no cooking · 1 serving · 40 g protein · ~360 kcal**
+
+▶ [Watch: Tuna Kati Roll, Tasty Nibbles (English)](https://www.youtube.com/watch?v=Nw03gfWxKpo). A canned-fish brand's channel: no well-known creator has this exact dish.
+
+## Temperature
+
+| Cook | Time | Safe temp |
+|---|---|---|
+| No cooking: the fish is already cooked in the can | Pack in the morning | Keep below 5 °C: fridge or an ice pack until lunch |
+
+## Ingredients
+
+- 1 can or pouch of wild salmon or tuna (Safe Catch, ~140 g), drained
+- 50 g whole-milk Greek yogurt
+- 30 g red onion, finely chopped
+- 50 g cucumber, finely chopped
+- 40 g Roma tomato, seeded and chopped
+- 1 green chili, finely chopped
+- 5 g cilantro, chopped
+- 10 ml lemon juice
+- 2 g chaat masala
+- 1 g Kashmiri chili powder
+- A pinch of kala namak
+- 1 high-protein tortilla
+- 30 g baby spinach
+
+## Steps
+
+1. Flake the fish into a box.
+2. Mix in the yogurt, onion, cucumber, tomato, green chili, cilantro, lemon juice, chaat masala, chili powder and kala namak.
+3. Pack the filling, spinach and tortilla separately.
+4. At lunch, lay the spinach on the tortilla, spoon the filling on top and roll it up tightly.
+
+## Tip
+
+Keep the filling apart from the tortilla until you eat, so the wrap doesn't go soggy.

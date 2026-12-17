@@ -4,7 +4,7 @@ Eat well without thinking about it: food I enjoy, planned once a week.
 
 ## My goal
 
-*What I want, by when.*
+Lose waist fat and build muscle. Protein about 125–160 g a day across breakfast, packed office lunch, pre-gym snack and post-gym dinner.
 
 ## About me
 
@@ -32,4 +32,4 @@ Eat well without thinking about it: food I enjoy, planned once a week.
 
 Meals come only from **Recipes**, which holds the 10–15 dishes I actually love.
 
-Browse them by meal in [[Meals.base|Meals]]: tabs for Breakfast, Lunch, Pre-gym and Dinner. Each recipe is **Draft** until I approve it.
+Browse them by meal in [[Meals.base|Meals]]: tabs for Breakfast, Lunch, Pre-gym and Dinner. Each recipe is **Draft** until I approve it. Every recipe links a YouTube video from a trusted creator, in Hindi or English.

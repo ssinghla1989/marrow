@@ -4,13 +4,10 @@ time: 5
 servings: 1
 protein: 36
 kcal: 440
-status: Draft
+status: Approved
 video: https://www.youtube.com/watch?v=zqy31_L6i9k
 ---
 # Overnight Protein Oats
-
-> [!warning] Draft
-> Not yet approved.
 
 **5 min + overnight · 1 serving · 36 g protein · ~440 kcal**
 

@@ -1,12 +1,58 @@
 ---
 meal: [Dinner, Lunch]
-time:
-servings:
-protein:
-kcal:
-status: To write
-video:
+time: 30
+servings: 2
+protein: 46
+kcal: 370
+status: Draft
+video: https://www.youtube.com/watch?v=aaq8rtX43ac
 ---
 # Keema Matar
 
-*Recipe to come.*
+> [!warning] Draft
+> Not yet approved.
+
+**30 min · 2 servings: dinner + tomorrow's lunch · 46 g protein · ~370 kcal per serving** *(with ground goat; ground lamb is ~38 g and ~700 kcal)*
+
+▶ [Watch: Dhaba Style Keema Matar, Spice Eats (English)](https://www.youtube.com/watch?v=aaq8rtX43ac). Uses goat mince; this version is cooked in the pressure cooker to save time.
+
+## Temperature
+
+| Cook | Time | Safe internal temp |
+|---|---|---|
+| Pressure cooker, medium heat | 2 whistles (~8 min), then let the pressure drop by itself | 71 °C, no pink left |
+| Reheat lunch portion | Microwave 2 min, stir halfway | 74 °C: steaming hot all through |
+
+## Ingredients
+
+- 400 g ground goat or lamb (bison or venison also work)
+- 150 g frozen green peas
+- 120 g red onion, finely chopped
+- 150 g Roma tomatoes (2), chopped
+- 15 g ginger-garlic paste
+- 1 green chili, slit
+- 10 g desi ghee
+- 2 g cumin seeds
+- 1 g turmeric
+- 4 g Kashmiri chili powder
+- 4 g coriander powder
+- 2 g garam masala
+- 2 g kasuri methi
+- 5 g salt
+- 60 ml water
+- 5 g cilantro, chopped
+
+## Steps
+
+1. Heat the ghee in the open pressure cooker on medium. Add the cumin seeds and let them sizzle for 30 seconds.
+2. Add the onion and green chili. Cook 4 minutes until light golden.
+3. Add the ginger-garlic paste and cook 1 minute.
+4. Turn the heat up, add the meat and break it up. Cook 4–5 minutes until no pink is left.
+5. Add the tomatoes, turmeric, chili powder, coriander powder and salt. Cook 2 minutes.
+6. Add the peas and 60 ml water. Close the lid and cook for 2 whistles on medium. Let the pressure drop by itself.
+7. Open, then cook uncovered 2 minutes to dry it out. Stir in the kasuri methi, garam masala and cilantro.
+8. Pack half in a lunch box for tomorrow.
+
+## Tip
+
+Ask the Indian store to mince the goat twice. Double-minced keema cooks faster and stays soft.

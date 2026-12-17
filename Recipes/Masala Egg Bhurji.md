@@ -4,13 +4,10 @@ time: 15
 servings: 1
 protein: 34
 kcal: 500
-status: Draft
+status: Approved
 video: https://www.youtube.com/watch?v=glUEnS8J84Q
 ---
 # Masala Egg Bhurji
-
-> [!warning] Draft
-> Not yet approved.
 
 **15 min · 1 serving · 34 g protein · ~500 kcal**
 

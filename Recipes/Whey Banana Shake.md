@@ -4,13 +4,10 @@ time: 3
 servings: 1
 protein: 30
 kcal: 320
-status: Draft
+status: Approved
 video: https://www.youtube.com/watch?v=hcXRwtPvjSg
 ---
 # Whey Banana Shake
-
-> [!warning] Draft
-> Not yet approved.
 
 **3 min · 1 serving · 30 g protein · ~320 kcal**
 

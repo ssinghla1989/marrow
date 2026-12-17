@@ -4,17 +4,14 @@ time: 25
 servings: 2
 protein: 44
 kcal: 350
-status: Draft
-video: https://www.youtube.com/watch?v=xjQMqxStqh0
+status: Approved
+video: https://www.youtube.com/shorts/jncvIG1FY5g
 ---
 # Air-Fryer Tandoori Chicken
 
-> [!warning] Draft
-> Not yet approved.
-
 **25 min (+30 min marinating) · 2 servings: dinner + tomorrow's lunch · 44 g protein · ~350 kcal per serving**
 
-▶ [Watch: Air Fryer Tandoori Chicken (English)](https://www.youtube.com/watch?v=xjQMqxStqh0)
+▶ [Watch: Chicken Tandoori, Chef Kunal Kapur (Hindi/English)](https://www.youtube.com/shorts/jncvIG1FY5g). For the marinade; use the air-fryer temperatures below.
 
 ## Temperature
 
