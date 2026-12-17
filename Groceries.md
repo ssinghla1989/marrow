@@ -1,71 +1,80 @@
 # Groceries
 
-The weekly staples, by store. **Ticked = in stock.** Untick an item when it runs out; the unticked items under each store are that store's shopping list. Tick them again once bought.
+The weekly staples, by type of food, each with its restock amount and store. **Ticked = in stock.** Untick an item when it runs out; the unticked items are the shopping list. Tick them again once bought.
 
-## Staples by store
+## Staples
 
-### Costco
+### Proteins
 
-- [x] Eggs — 60
-- [x] Chicken thighs, boneless skinless — ~2.7 kg pack
-- [x] Salmon fillets, frozen — ~1.4 kg bag
-- [x] Tuna in water — 8 × 198 g cans
-- [x] Plain Greek yogurt, 0–2% fat — 2 × 1.36 kg
-- [x] Mixed berries — 1.8 kg
-- [x] Black beans — 8 × 425 g cans
-- [x] High-protein tortillas — 8-pack
-- [x] Shelled pistachios — 680 g
-- [x] Avocado oil spray — 2-pack
-- [x] Whey isolate — 2.27 kg
-- [x] Vitamin D3 — 1 bottle
+- [x] Eggs — 60 · Costco
+- [x] Chicken thighs, boneless skinless — ~2.7 kg pack · Costco
+- [x] Goat or lamb mince (keema, seekh) — 1 kg · Indian store
+- [x] Salmon fillets, frozen — ~1.4 kg bag · Costco
+- [x] Tuna in water — 8 × 198 g cans · Costco
 
-### Aldi
+### Dairy
 
-- [x] Milk, 2% — 3.8 L
-- [x] Shredded Mexican cheese — 450 g
-- [x] Green peas — 454 g
-- [x] Sweet corn — 454 g
-- [x] Roma tomatoes — 1 kg
-- [x] Lemons — 6
-- [x] Bananas — 6–7
-- [x] Cucumbers — 2
-- [x] Romaine hearts — 3-pack
-- [x] Rolled oats — 1.2 kg
-- [x] Chia seeds — 340 g
-- [x] Salsa — ~450 g jar
-- [x] Crushed tomatoes — 794 g can
-- [x] Honey — 680 g
-- [x] Smoked paprika — 50 g
+- [x] Plain Greek yogurt, 0–2% fat — 2 × 1.36 kg · Costco
+- [x] Milk, 2% — 3.8 L · Aldi
+- [x] Paneer — 400 g · Indian store
+- [x] Shredded Mexican cheese — 450 g · Aldi
+- [x] Ghee — 500 g · Indian store
 
-### Sprouts
+### Frozen
 
-- [x] Creatine monohydrate — 500 g
-- [x] Magnesium glycinate — 1 bottle
+- [x] Green peas — 454 g · Aldi
+- [x] Sweet corn — 454 g · Aldi
+- [x] Mixed berries — 1.8 kg · Costco
 
-### Indian store
+### Fresh
 
-- [x] Goat or lamb mince (keema, seekh) — 1 kg
-- [x] Paneer — 400 g
-- [x] Ghee — 500 g
-- [x] Red onions — 2 kg
-- [x] Green chilies — 100 g
-- [x] Cilantro — 1 bunch
-- [x] Mint — 1 bunch
-- [x] Basmati rice — 4.5 kg
-- [x] Yellow moong dal — 2 kg
-- [x] Ginger-garlic paste — 1 kg jar
-- [x] Turmeric — 200 g
-- [x] Kashmiri chili powder — 200 g
-- [x] Cumin seeds — 200 g
-- [x] Coriander powder — 200 g
-- [x] Cumin powder — 200 g
-- [x] Garam masala — 100 g
-- [x] Chaat masala — 100 g
-- [x] Tandoori masala — 100 g
-- [x] Kala namak (black salt) — 100 g
-- [x] Kasuri methi — 50 g
-- [x] Green cardamom — 50 g
-- [x] Saffron — 1 g
+- [x] Red onions — 2 kg · Indian store
+- [x] Roma tomatoes — 1 kg · Aldi
+- [x] Green chilies — 100 g · Indian store
+- [x] Cilantro — 1 bunch · Indian store
+- [x] Mint — 1 bunch · Indian store
+- [x] Lemons — 6 · Aldi
+- [x] Bananas — 6–7 · Aldi
+- [x] Cucumbers — 2 · Aldi
+- [x] Romaine hearts — 3-pack · Aldi
+
+### Pantry
+
+- [x] Rolled oats — 1.2 kg · Aldi
+- [x] Chia seeds — 340 g · Aldi
+- [x] Basmati rice — 4.5 kg · Indian store
+- [x] Yellow moong dal — 2 kg · Indian store
+- [x] Black beans — 8 × 425 g cans · Costco
+- [x] Salsa — ~450 g jar · Aldi
+- [x] Crushed tomatoes — 794 g can · Aldi
+- [x] Ginger-garlic paste — 1 kg jar · Indian store
+- [x] High-protein tortillas — 8-pack · Costco
+- [x] Shelled pistachios — 680 g · Costco
+- [x] Honey — 680 g · Aldi
+- [x] Avocado oil spray — 2-pack · Costco
+
+### Spices
+
+- [x] Turmeric — 200 g · Indian store
+- [x] Kashmiri chili powder — 200 g · Indian store
+- [x] Cumin seeds — 200 g · Indian store
+- [x] Coriander powder — 200 g · Indian store
+- [x] Cumin powder — 200 g · Indian store
+- [x] Garam masala — 100 g · Indian store
+- [x] Chaat masala — 100 g · Indian store
+- [x] Tandoori masala — 100 g · Indian store
+- [x] Kala namak (black salt) — 100 g · Indian store
+- [x] Kasuri methi — 50 g · Indian store
+- [x] Green cardamom — 50 g · Indian store
+- [x] Saffron — 1 g · Indian store
+- [x] Smoked paprika — 50 g · Aldi
+
+### Supplements
+
+- [x] Whey isolate — 2.27 kg · Costco
+- [x] Creatine monohydrate — 500 g · Sprouts
+- [x] Vitamin D3 — 1 bottle · Costco
+- [x] Magnesium glycinate — 1 bottle · Sprouts
 
 ## Nutrition reference
 
