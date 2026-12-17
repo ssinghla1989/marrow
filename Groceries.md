@@ -6,25 +6,32 @@ The weekly staples, by type of food, each with its restock amount and store. **T
 
 ### Proteins
 
-- [x] Eggs — 60 · Costco
+- [x] Pasture-raised organic eggs — 2 × 24 · Costco
 - [x] Chicken thighs, boneless skinless — ~2.7 kg pack · Costco
-- [x] Goat or lamb mince (keema, seekh) — 1 kg · Indian store
-- [x] Salmon fillets, frozen — ~1.4 kg bag · Costco
-- [x] Tuna in water — 8 × 198 g cans · Costco
+- [x] Ground bison, venison or lean beef (keema, seekh) — 1 kg · Whole Foods
+- [x] Goat, bone-in curry cut — 1 kg · Indian store
+- [x] Wild salmon fillets, frozen — ~1.4 kg bag · Costco
+- [x] Wild salmon, canned or pouch (Safe Catch) — 6 · Sprouts
+- [x] Tuna, canned or pouch (Safe Catch) — 6 · Sprouts
+- [x] Sardines, canned (Wild Planet or similar) — 6 · Sprouts
 
 ### Dairy
 
-- [x] Plain Greek yogurt, 0–2% fat — 2 × 1.36 kg · Costco
-- [x] Milk, 2% — 3.8 L · Aldi
+- [x] Plain whole-milk Greek yogurt — ~2 kg · Costco
+- [x] Alexandre Family Farm whole milk — 2 × 1.9 L · Sprouts
 - [x] Paneer — 400 g · Indian store
 - [x] Shredded Mexican cheese — 450 g · Aldi
-- [x] Ghee — 500 g · Indian store
+- [x] Organic desi ghee — 500 g · Indian store
+- [x] Cottage cheese, whole milk — 2 × 450 g · Sprouts
 
 ### Frozen
 
 - [x] Green peas — 454 g · Aldi
 - [x] Sweet corn — 454 g · Aldi
 - [x] Mixed berries — 1.8 kg · Costco
+- [x] Organic mixed vegetables — ~2 kg · Costco
+- [x] Organic broccoli — ~1.8 kg · Costco
+- [x] Parathas (backup) — 1 pack · Indian store
 
 ### Fresh
 
@@ -37,6 +44,8 @@ The weekly staples, by type of food, each with its restock amount and store. **T
 - [x] Bananas — 6–7 · Aldi
 - [x] Cucumbers — 2 · Aldi
 - [x] Romaine hearts — 3-pack · Aldi
+- [x] Organic baby spinach — 450 g · Costco
+- [x] Sweet potatoes or potatoes — 2 kg · Aldi
 
 ### Pantry
 
@@ -51,6 +60,7 @@ The weekly staples, by type of food, each with its restock amount and store. **T
 - [x] High-protein tortillas — 8-pack · Costco
 - [x] Shelled pistachios — 680 g · Costco
 - [x] Honey — 680 g · Aldi
+- [x] Extra-virgin olive oil — 1 L · Costco
 - [x] Avocado oil spray — 2-pack · Costco
 
 ### Spices
