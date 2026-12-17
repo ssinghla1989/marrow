@@ -1,20 +1,31 @@
 ---
 meal: [Breakfast]
-time: 5
+time: 2
 servings: 1
-protein: 36
-kcal: 440
+protein: 35
+kcal: 390
 status: Approved
 ---
 # Overnight Protein Oats
 
-**5 min + overnight · 1 serving · 36 g protein · ~440 kcal**
+**Simple version · 2 min + overnight · 1 serving · ~35 g protein · ~390 kcal**
+
+▶ [Watch: Overnight Oats, easy and healthy, Downshiftology (English). Add the whey to her base.](https://www.youtube.com/watch?v=Lkl9_3-jX6c)
+
+- 40 g rolled oats
+- 25 g whey isolate
+- 200 ml whole milk
+
+1. Shake everything in a jar with the lid on.
+2. Refrigerate overnight. Eat cold.
+
+## Full version
+
+*5 min + overnight · 1 serving · 36 g protein · ~440 kcal. More ingredients, more flavor, for when you have time.*
 
 ▶ [Watch: Overnight Oats, Sanjeev Kapoor Khazana (Hindi/English)](https://www.youtube.com/watch?v=MK6b6dv5SUU). His version uses seeds and fruit; this one adds whey for protein.
 
-Short on time or ingredients? Use the [[#Lazy version]].
-
-## Ingredients
+### Ingredients
 
 - 40 g rolled oats
 - 25 g whey isolate, vanilla or unflavored
@@ -23,26 +34,13 @@ Short on time or ingredients? Use the [[#Lazy version]].
 - 75 g frozen mixed berries
 - A pinch of ground green cardamom (optional)
 
-## Steps
+### Steps
 
 1. In a jar, whisk the whey into the milk until there are no lumps.
 2. Stir in the oats, chia seeds and cardamom.
 3. Put the berries on top, close the lid and refrigerate for at least 6 hours.
 4. In the morning, stir. Add a splash of milk if it is too thick. Eat cold, or microwave for 1 minute.
 
-## Tip
+### Tip
 
 Make two jars at a time. They keep 2 days in the fridge, which fits your 2-day rule.
-
-## Lazy version
-
-*2 min + overnight · 1 serving · ~35 g protein · ~390 kcal*
-
-▶ [Watch: Easy 3-Ingredient Overnight Oats with Extra Protein, Cuisine and Travel (English)](https://www.youtube.com/watch?v=6-khcr9MPyI)
-
-- 40 g rolled oats
-- 25 g whey isolate
-- 200 ml whole milk
-
-1. Shake everything in a jar with the lid on.
-2. Refrigerate overnight. Eat cold.

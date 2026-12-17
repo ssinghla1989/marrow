@@ -11,34 +11,33 @@ status: Draft
 > [!warning] Draft
 > Not yet approved.
 
-**— min · — servings · — g protein · ~— kcal** *(per serving)*
+**Simple version · — min hands-on · — servings · ~— g protein · ~— kcal**
 
 ▶ [Watch on YouTube](https://www.youtube.com/)
 
-Short on time or ingredients? Use the [[#Lazy version]].
+- 
 
-## Temperature
+1. 
+
+## Full version
+
+*— min · — g protein · ~— kcal. More ingredients, more flavor, for when you have time.*
+
+▶ [Watch on YouTube](https://www.youtube.com/)
+
+### Temperature
 
 | Cook | Time | Safe internal temp |
 |---|---|---|
 |  |  |  |
 
-## Ingredients
+### Ingredients
 
 - 
 
-## Steps
+### Steps
 
 1. 
 
-## Tip
+### Tip
 
-## Lazy version
-
-*— min · — g protein · ~— kcal*
-
-▶ [Watch on YouTube](https://www.youtube.com/)
-
-- 
-
-1. 

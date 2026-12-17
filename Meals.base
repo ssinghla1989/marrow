@@ -8,7 +8,7 @@ properties:
   meal:
     displayName: Meal
   time:
-    displayName: Min
+    displayName: Hands-on min
   servings:
     displayName: Serves
   protein:

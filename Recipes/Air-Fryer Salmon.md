@@ -1,9 +1,9 @@
 ---
 meal: [Dinner, Lunch]
-time: 20
+time: 2
 servings: 2
-protein: 50
-kcal: 360
+protein: 46
+kcal: 330
 status: Draft
 ---
 # Air-Fryer Salmon
@@ -11,20 +11,33 @@ status: Draft
 > [!warning] Draft
 > Not yet approved.
 
-**20 min · 2 servings: dinner + tomorrow's lunch · 50 g protein · ~360 kcal per serving, with broccoli**
+**Simple version · 2 min hands-on, cooks from frozen · 2 servings · ~46 g protein · ~330 kcal per serving**
+
+▶ [Watch: Air Fryer Salmon, Fresh or Frozen, Detoxinista (English)](https://www.youtube.com/watch?v=Bow-Hgh01P0)
+
+- 2 wild salmon fillets, frozen is fine
+- Avocado oil spray
+- 4 g tandoori masala + 2 g salt
+- 300 g frozen broccoli
+
+1. Spray the salmon and sprinkle it with the tandoori masala and salt. Put the broccoli around it.
+2. Air-fry at 200 °C: 12–15 minutes from frozen, 8–10 if thawed, until the thickest part reads 63 °C.
+3. Pack one fillet and half the broccoli for tomorrow.
+
+## Full version
+
+*20 min · 2 servings: dinner + tomorrow's lunch · 50 g protein · ~360 kcal per serving, with broccoli. More ingredients, more flavor, for when you have time.*
 
 ▶ [Watch: South Indian Fish Fry in the air fryer, Chef Ranveer Brar (Smart Cooking by Philips, Hindi)](https://www.youtube.com/watch?v=wvrZi1ctk94). His masala works on salmon; wild salmon needs less time.
 
-Short on time or ingredients? Use the [[#Lazy version]].
-
-## Temperature
+### Temperature
 
 | Cook | Time | Safe internal temp |
 |---|---|---|
 | Air fryer, 200 °C, preheated | 8–10 min, no flipping | 63 °C in the thickest part: it flakes easily |
 | Lunch portion | Eat cold, or microwave 1–1½ min | Cold from the fridge, or 74 °C if reheated |
 
-## Ingredients
+### Ingredients
 
 - 2 wild salmon fillets, ~400 g total, thawed overnight in the fridge
 - 50 g whole-milk Greek yogurt
@@ -39,7 +52,7 @@ Short on time or ingredients? Use the [[#Lazy version]].
 - 300 g frozen organic broccoli
 - Avocado oil spray
 
-## Steps
+### Steps
 
 1. Pat the salmon dry. Mix the yogurt, ginger-garlic paste, spices, 2 g of the salt and the lemon juice, and spread it over the top and sides of the fish.
 2. Preheat the air fryer to 200 °C for 3 minutes.
@@ -47,21 +60,6 @@ Short on time or ingredients? Use the [[#Lazy version]].
 4. Air-fry 8–10 minutes until the salmon reads 63 °C and flakes easily.
 5. Pack one fillet and half the broccoli for tomorrow's lunch.
 
-## Tip
+### Tip
 
-Move the fillets from the freezer to the fridge the night before; thawed salmon cooks more evenly. Forgot? Cook it from frozen as in the Lazy version.
-
-## Lazy version
-
-*2 min hands-on, cooks from frozen · 2 servings · ~46 g protein · ~330 kcal per serving*
-
-▶ [Watch: Air Fryer Salmon, Fresh or Frozen, Detoxinista (English)](https://www.youtube.com/watch?v=Bow-Hgh01P0)
-
-- 2 wild salmon fillets, frozen is fine
-- Avocado oil spray
-- 4 g tandoori masala + 2 g salt
-- 300 g frozen broccoli
-
-1. Spray the salmon and sprinkle it with the tandoori masala and salt. Put the broccoli around it.
-2. Air-fry at 200 °C: 12–15 minutes from frozen, 8–10 if thawed, until the thickest part reads 63 °C.
-3. Pack one fillet and half the broccoli for tomorrow.
+Move the fillets from the freezer to the fridge the night before; thawed salmon cooks more evenly. Forgot? Cook it from frozen as in the simple version.

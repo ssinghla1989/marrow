@@ -1,9 +1,9 @@
 ---
 meal: [Dinner, Lunch]
-time: 50
+time: 5
 servings: 2
-protein: 52
-kcal: 425
+protein: 51
+kcal: 380
 status: Draft
 ---
 # Red Meat Curry (bone-in goat, pressure cooker)
@@ -11,20 +11,34 @@ status: Draft
 > [!warning] Draft
 > Not yet approved.
 
-**50 min, about 15 of it hands-on · 2 servings: dinner + tomorrow's lunch · 52 g protein · ~425 kcal per serving**
+**Simple version · 5 min hands-on · 2 servings · ~51 g protein · ~380 kcal per serving**
+
+▶ [Watch: Dahi Wala Gosht: mutton curry with just 5 ingredients, Chef Ranveer Brar (Hindi)](https://www.youtube.com/watch?v=GL3qgBGjSYU)
+
+- 700 g bone-in goat curry cut
+- 100 g whole-milk Greek yogurt
+- 20 g ginger-garlic paste
+- 6 g garam masala + 5 g Kashmiri chili powder
+- 6 g salt
+
+1. Put everything in the pressure cooker with 250 ml water and stir. No onion and no browning.
+2. Cook 6 whistles on medium and let the pressure drop. The meat should come off the bone easily; if not, do 1–2 more whistles.
+3. Pack half for tomorrow.
+
+## Full version
+
+*50 min, about 15 of it hands-on · 2 servings: dinner + tomorrow's lunch · 52 g protein · ~425 kcal per serving. More ingredients, more flavor, for when you have time.*
 
 ▶ [Watch: Sindhi Mutton Curry in the pressure cooker, Chef Ranveer Brar (Hindi)](https://www.youtube.com/watch?v=YYGK-8ixkH8)
 
-Short on time or ingredients? Use the [[#Lazy version]].
-
-## Temperature
+### Temperature
 
 | Cook | Time | Safe internal temp |
 |---|---|---|
 | Pressure cooker, medium heat | 5–6 whistles, then let the pressure drop by itself (~10 min) | Done when the meat comes off the bone easily; well above 71 °C |
 | Reheat lunch portion | Microwave 2 min, stir halfway | 74 °C: steaming hot all through |
 
-## Ingredients
+### Ingredients
 
 - 700 g bone-in goat curry cut (about 450 g meat)
 - 100 g whole-milk Greek yogurt
@@ -44,7 +58,7 @@ Short on time or ingredients? Use the [[#Lazy version]].
 - 250 ml water
 - 5 g cilantro, chopped
 
-## Steps
+### Steps
 
 1. Mix the goat with the yogurt, ginger-garlic paste, turmeric, chili powder, coriander powder and salt. Leave 15 minutes, or overnight in the fridge.
 2. Heat the ghee in the open pressure cooker on medium. Add the cumin seeds and cardamom and let them sizzle for 30 seconds.
@@ -55,22 +69,6 @@ Short on time or ingredients? Use the [[#Lazy version]].
 7. Check the meat comes off the bone easily. If not, cook 1–2 more whistles.
 8. Stir in the kasuri methi, garam masala and cilantro. Pack half for tomorrow.
 
-## Tip
+### Tip
 
 Marinate the goat the night before. The yogurt tenderizes it, and the evening cook becomes mostly waiting for whistles.
-
-## Lazy version
-
-*5 min hands-on · 2 servings · ~51 g protein · ~380 kcal per serving*
-
-▶ [Watch: Dahi Wala Gosht: mutton curry with just 5 ingredients, Chef Ranveer Brar (Hindi)](https://www.youtube.com/watch?v=GL3qgBGjSYU)
-
-- 700 g bone-in goat curry cut
-- 100 g whole-milk Greek yogurt
-- 20 g ginger-garlic paste
-- 6 g garam masala + 5 g Kashmiri chili powder
-- 6 g salt
-
-1. Put everything in the pressure cooker with 250 ml water and stir. No onion and no browning.
-2. Cook 6 whistles on medium and let the pressure drop. The meat should come off the bone easily; if not, do 1–2 more whistles.
-3. Pack half for tomorrow.
