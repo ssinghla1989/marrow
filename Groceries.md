@@ -8,12 +8,11 @@ The weekly staples, by type of food, each with its restock amount and store. **T
 
 - [x] Pasture-raised organic eggs — 2 × 24 · Costco
 - [x] Chicken thighs, boneless skinless — ~2.7 kg pack · Costco
-- [x] Ground bison, venison or lean beef (keema, seekh) — 1 kg · Whole Foods
+- [x] Ground goat or lamb (keema, seekh) — 1 kg · Indian store
+- [x] Ground bison, venison or lean beef — 1 kg · Whole Foods
 - [x] Goat, bone-in curry cut — 1 kg · Indian store
 - [x] Wild salmon fillets, frozen — ~1.4 kg bag · Costco
-- [x] Wild salmon, canned or pouch (Safe Catch) — 6 · Sprouts
-- [x] Tuna, canned or pouch (Safe Catch) — 6 · Sprouts
-- [x] Sardines, canned (Wild Planet or similar) — 6 · Sprouts
+- [x] Canned or pouch fish: wild salmon, tuna, sardines (Safe Catch, Wild Planet) — 12, mixed · Sprouts
 
 ### Dairy
 
@@ -43,7 +42,6 @@ The weekly staples, by type of food, each with its restock amount and store. **T
 - [x] Lemons — 6 · Aldi
 - [x] Bananas — 6–7 · Aldi
 - [x] Cucumbers — 2 · Aldi
-- [x] Romaine hearts — 3-pack · Aldi
 - [x] Organic baby spinach — 450 g · Costco
 - [x] Sweet potatoes or potatoes — 2 kg · Aldi
 
