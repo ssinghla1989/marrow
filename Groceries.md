@@ -1,61 +1,130 @@
 # Groceries
 
-The weekly staples. Numbers are approximate, per typical serving.
+The weekly staples, by store. **Ticked = in stock.** Untick an item when it runs out; the unticked items under each store are that store's shopping list. Tick them again once bought.
 
-## Protein
+## Staples by store
 
-| Item | Serving | Calories | Protein | What else it gives |
+### Costco
+
+- [x] Eggs — 60
+- [x] Chicken thighs, boneless skinless — ~2.7 kg pack
+- [x] Salmon fillets, frozen — ~1.4 kg bag
+- [x] Tuna in water — 8 × 198 g cans
+- [x] Plain Greek yogurt, 0–2% fat — 2 × 1.36 kg
+- [x] Mixed berries — 1.8 kg
+- [x] Black beans — 8 × 425 g cans
+- [x] High-protein tortillas — 8-pack
+- [x] Shelled pistachios — 680 g
+- [x] Avocado oil spray — 2-pack
+- [x] Whey isolate — 2.27 kg
+- [x] Vitamin D3 — 1 bottle
+
+### Aldi
+
+- [x] Milk, 2% — 3.8 L
+- [x] Shredded Mexican cheese — 450 g
+- [x] Green peas — 454 g
+- [x] Sweet corn — 454 g
+- [x] Roma tomatoes — 1 kg
+- [x] Lemons — 6
+- [x] Bananas — 6–7
+- [x] Cucumbers — 2
+- [x] Romaine hearts — 3-pack
+- [x] Rolled oats — 1.2 kg
+- [x] Chia seeds — 340 g
+- [x] Salsa — ~450 g jar
+- [x] Crushed tomatoes — 794 g can
+- [x] Honey — 680 g
+- [x] Smoked paprika — 50 g
+
+### Sprouts
+
+- [x] Creatine monohydrate — 500 g
+- [x] Magnesium glycinate — 1 bottle
+
+### Indian store
+
+- [x] Goat or lamb mince (keema, seekh) — 1 kg
+- [x] Paneer — 400 g
+- [x] Ghee — 500 g
+- [x] Red onions — 2 kg
+- [x] Green chilies — 100 g
+- [x] Cilantro — 1 bunch
+- [x] Mint — 1 bunch
+- [x] Basmati rice — 4.5 kg
+- [x] Yellow moong dal — 2 kg
+- [x] Ginger-garlic paste — 1 kg jar
+- [x] Turmeric — 200 g
+- [x] Kashmiri chili powder — 200 g
+- [x] Cumin seeds — 200 g
+- [x] Coriander powder — 200 g
+- [x] Cumin powder — 200 g
+- [x] Garam masala — 100 g
+- [x] Chaat masala — 100 g
+- [x] Tandoori masala — 100 g
+- [x] Kala namak (black salt) — 100 g
+- [x] Kasuri methi — 50 g
+- [x] Green cardamom — 50 g
+- [x] Saffron — 1 g
+
+## Nutrition reference
+
+*Numbers are approximate, per typical serving.*
+
+### Protein
+
+| Item | Serving | kcal | Protein | What else it gives |
 |---|---|---|---|---|
-| Eggs | 2 large | 140 | 12 g | Choline, B12, vitamin D, lutein |
-| Greek yogurt, plain | 1 cup | 150–170 | 20 g | Calcium, probiotics |
+| Eggs | 2 large (~100 g) | 140 | 12 g | Choline, B12, vitamin D, lutein |
+| Greek yogurt, plain | 225 g | 150–170 | 20 g | Calcium, probiotics |
 | Chicken, breast or thighs | 150 g cooked | 250–300 | 35–45 g | Lean, cheap, B vitamins |
 | Lean ground beef, 90/10 | 150 g cooked | 320 | 38 g | Iron, zinc, B12, creatine |
 | Canned salmon | 100 g | 140 | 22 g | Omega-3s, vitamin D, calcium |
-| Sardines | 1 can | 190 | 22 g | Omega-3s, vitamin D, calcium |
-| Cottage cheese | 1 cup | 180 | 25 g | Calcium, slow-digesting protein |
-| Safe Catch salmon pouch | 3 oz pouch | 90 | 18 g | No-cook, travels well |
-| Kefir, plain | 1 cup | 110 | 9–11 g | Probiotics, calcium |
+| Sardines | 1 can (~90 g drained) | 190 | 22 g | Omega-3s, vitamin D, calcium |
+| Cottage cheese | 225 g | 180 | 25 g | Calcium, slow-digesting protein |
+| Safe Catch salmon pouch | 85 g pouch | 90 | 18 g | No-cook, travels well |
+| Kefir, plain | 240 ml | 110 | 9–11 g | Probiotics, calcium |
 
-## Vegetables and fruit
+### Vegetables and fruit
 
-| Item | Serving | Calories | Fiber | What it gives |
+| Item | Serving | kcal | Fiber | What it gives |
 |---|---|---|---|---|
-| Frozen mixed vegetables | 1 cup | 70 | 4 g | Vitamins A and C |
-| Frozen broccoli | 1 cup | 55 | 5 g | Vitamins C and K |
-| Spinach or leafy greens | 2 cups raw | 15 | 1–2 g | Folate, vitamin K, magnesium |
-| Frozen mixed berries | 1 cup | 70 | 4 g | Antioxidants, vitamin C |
+| Frozen mixed vegetables | ~140 g | 70 | 4 g | Vitamins A and C |
+| Frozen broccoli | ~150 g | 55 | 5 g | Vitamins C and K |
+| Spinach or leafy greens | 60 g raw | 15 | 1–2 g | Folate, vitamin K, magnesium |
+| Frozen mixed berries | ~140 g | 70 | 4 g | Antioxidants, vitamin C |
 | Bananas | 1 medium | 105 | 3 g | Potassium, quick energy |
 | Apples | 1 medium | 95 | 4 g | Filling, easy snack |
 | Oranges or other citrus | 1 medium | 60 | 3 g | Vitamin C |
-| Raw veg: baby carrots, cherry tomatoes, cucumber, bell pepper | 1 cup | 30 | 2 g | No-prep snacking, vitamins A and C |
+| Raw veg: baby carrots, cherry tomatoes, cucumber, bell pepper | ~120 g | 30 | 2 g | No-prep snacking, vitamins A and C |
 | Lemons | ½ lemon | 10 | 0 g | Brightens fish, veg and dressings |
 
-## Starches
+### Starches
 
-| Item | Serving | Calories | Protein / fiber | What it gives |
+| Item | Serving | kcal | Protein / fiber | What it gives |
 |---|---|---|---|---|
 | Potatoes | 1 medium | 160 | 4 g / 4 g | Very filling, potassium, vitamin C |
 | Sweet potatoes | 1 medium | 100–130 | 2 g / 4 g | Vitamin A |
-| Oats | ½ cup dry | 150 | 5 g / 4 g | Beta-glucan fiber, iron, magnesium |
-| Canned lentils or beans | ½ cup | 110 | 8 g / 7 g | Fiber, folate, iron |
-| Rice, optional | 1 cup cooked | 210 | 4 g / 1–3 g | Variety; hands-off in a rice cooker |
+| Oats | 40 g dry | 150 | 5 g / 4 g | Beta-glucan fiber, iron, magnesium |
+| Canned lentils or beans | 130 g | 110 | 8 g / 7 g | Fiber, folate, iron |
+| Rice, optional | 180 g cooked | 210 | 4 g / 1–3 g | Variety; hands-off in a rice cooker |
 
-## Fats and extras
+### Fats and extras
 
-| Item | Serving | Calories | What it gives |
+| Item | Serving | kcal | What it gives |
 |---|---|---|---|
-| Extra-virgin olive oil | 1 tbsp | 120 | Heart-healthy fats, polyphenols |
+| Extra-virgin olive oil | 14 g (15 ml) | 120 | Heart-healthy fats, polyphenols |
 | Nuts, almonds or walnuts | 30 g | 180 | 4–6 g protein, vitamin E, magnesium |
-| Ground flax or chia | 1 tbsp | 40–55 | Fiber, plant omega-3s |
-| Kimchi or sauerkraut | ¼ cup | 10 | Probiotics |
+| Ground flax or chia | 10 g | 40–55 | Fiber, plant omega-3s |
+| Kimchi or sauerkraut | 40 g | 10 | Probiotics |
 | Avocado | ½ fruit | 120 | Fiber, healthy fat, potassium |
 | Pumpkin seeds | 30 g | 160 | 8 g protein, magnesium, zinc |
 
-## Flavor
+### Flavor
 
 Garlic, onions, salsa or hot sauce, iodized salt (for iodine), pepper, one spice blend.
 
-## Supplements
+### Supplements
 
 | Item | What it gives |
 |---|---|
