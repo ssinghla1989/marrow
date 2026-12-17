@@ -4,12 +4,9 @@ time: 5
 servings: 2
 protein: 9
 kcal: 170
-status: Draft
+status: Approved
 ---
 # Greek Yogurt Shrikhand Bowl
-
-> [!warning] Draft
-> Not yet approved.
 
 > [!info] From YouTube only
 > Ingredients and steps follow the linked videos. I only scaled quantities and converted them to metric (≈ = converted from cups or spoons). My own ideas are under **Suggestions**.

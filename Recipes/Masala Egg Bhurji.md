@@ -4,12 +4,9 @@ time: 20
 servings: 1
 protein: 27
 kcal: 560
-status: Draft
+status: Approved
 ---
 # Masala Egg Bhurji
-
-> [!warning] Draft
-> Not yet approved.
 
 > [!info] From YouTube only
 > Ingredients and steps follow the linked videos. I only scaled quantities and converted them to metric (≈ = converted from cups or spoons). My own ideas are under **Suggestions**.
