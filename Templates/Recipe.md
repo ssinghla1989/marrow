@@ -11,25 +11,14 @@ status: Draft
 > [!warning] Draft
 > Not yet approved.
 
-**Simple version · — min hands-on · — servings · ~— g protein · ~— kcal**
+> [!info] From YouTube only
+> Ingredients and steps follow the linked videos. I only scaled quantities and converted them to metric (≈ = converted from cups or spoons). My own ideas are under **Suggestions**.
+
+## Simple version
+
+*Creator · — min · scale · ~— g protein · ~— kcal*
 
 ▶ [Watch on YouTube](https://www.youtube.com/)
-
-- 
-
-1. 
-
-## Full version
-
-*— min · — g protein · ~— kcal. More ingredients, more flavor, for when you have time.*
-
-▶ [Watch on YouTube](https://www.youtube.com/)
-
-### Temperature
-
-| Cook | Time | Safe internal temp |
-|---|---|---|
-|  |  |  |
 
 ### Ingredients
 
@@ -39,5 +28,22 @@ status: Draft
 
 1. 
 
-### Tip
+## Full version
 
+*Creator · — min · scale · ~— g protein · ~— kcal*
+
+▶ [Watch on YouTube](https://www.youtube.com/)
+
+### Ingredients
+
+- 
+
+### Steps
+
+1. 
+
+## Suggestions
+
+*My ideas, not from the videos.*
+
+- 
