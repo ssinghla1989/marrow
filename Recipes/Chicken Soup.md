@@ -56,5 +56,5 @@ status: Approved
 
 *My ideas, not from the video.*
 
-- Your goat bone-in curry cut or bone-in chicken legs from the staples work here.
+- Bone-in chicken legs or drumsticks work as the bone-in chicken.
 - Bring the reheated lunch portion to a full boil before drinking.
