@@ -10,6 +10,7 @@
 - Epictetus — *Enchiridion*, then *Discourses*
 - How to Live a Meaningful Life: Using Design Thinking to Unlock Purpose, Joy, and Flow Every Day — Bill Burnett and Dave Evans
 - Essays — Michel de Montaigne, tr. M. A. Screech
+- The Wisdom of Life — Arthur Schopenhauer
 
 ## Health
 
