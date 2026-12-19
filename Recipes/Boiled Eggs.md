@@ -4,12 +4,9 @@ time: 15
 servings: 1
 protein: 13
 kcal: 145
-status: Draft
+status: Approved
 ---
 # Boiled Eggs
-
-> [!warning] Draft
-> Not yet approved.
 
 > [!info] From YouTube only
 > Ingredients and steps follow the linked video. I only converted it to metric. My own ideas are under **Suggestions**.

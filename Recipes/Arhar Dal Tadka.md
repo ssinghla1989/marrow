@@ -4,12 +4,9 @@ time: 30
 servings: 2
 protein: 22
 kcal: 480
-status: Draft
+status: Approved
 ---
 # Arhar Dal Tadka
-
-> [!warning] Draft
-> Not yet approved.
 
 > [!info] From YouTube only
 > Ingredients and steps follow the linked video. I only converted it to metric (≈ = converted from cups or spoons). My own ideas are under **Suggestions**.
