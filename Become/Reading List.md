@@ -13,6 +13,7 @@
 - Essays — Michel de Montaigne, tr. M. A. Screech
 - The Wisdom of Life — Arthur Schopenhauer
 - Essays and Aphorisms — Arthur Schopenhauer, tr. R. J. Hollingdale (Penguin)
+- Conversations with Goethe — Johann Peter Eckermann
 
 ## Health
 
@@ -29,6 +30,7 @@
 ## Love
 
 - Dating Without Fear — Thomas Smithyman
+- On Friendship and On Old Age — Cicero
 
 ## Play
 
