@@ -30,3 +30,4 @@
 ## Play
 
 - The Master and Margarita — Mikhail Bulgakov, tr. Pevear & Volokhonsky (Penguin Classics Deluxe, 2016)
+- Middlemarch — George Eliot
