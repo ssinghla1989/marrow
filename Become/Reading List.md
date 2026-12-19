@@ -1,0 +1,30 @@
+# Reading List
+
+## Wisdom
+
+- Letters on Ethics — Seneca
+- Bhagavad Gita — Gita Press, Gorakhpur
+- Walden and On the Duty of Civil Disobedience — Henry David Thoreau
+- Plutarch — selections from the *Lives*
+- Plato — *The Last Days of Socrates*, then *Republic*
+- Epictetus — *Enchiridion*, then *Discourses*
+
+## Health
+
+- Feeling Great — David Burns
+- A Guide to Rational Living — Albert Ellis
+
+## Work
+
+- The Art of Doing Science and Engineering: Learning to Learn — Richard Hamming
+- 7 Rules of Power — Jeffrey Pfeffer
+- The Prince — Niccolò Machiavelli
+- Disciplined Entrepreneurship — Bill Aulet
+
+## Love
+
+- Dating Without Fear — Thomas Smithyman
+
+## Play
+
+- The Master and Margarita — Mikhail Bulgakov, tr. Pevear & Volokhonsky (Penguin Classics Deluxe, 2016)
