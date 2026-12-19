@@ -4,12 +4,9 @@ time:
 servings:
 protein:
 kcal:
-status: Draft
+status: Approved
 ---
 # {{title}}
-
-> [!warning] Draft
-> Not yet approved.
 
 > [!info] From YouTube only
 > Ingredients and steps follow the linked video. I only scaled quantities and converted them to metric (≈ = converted from cups or spoons). My own ideas are under **Suggestions**.

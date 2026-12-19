@@ -4,12 +4,9 @@ time: 12
 servings: 1
 protein: 25
 kcal: 290
-status: Draft
+status: Approved
 ---
 # Boiled-Egg Chaat
-
-> [!warning] Draft
-> Not yet approved.
 
 **Simple version · 12 min, mostly waiting · 1 serving · ~25 g protein · ~290 kcal**
 

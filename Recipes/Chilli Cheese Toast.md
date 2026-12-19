@@ -4,12 +4,9 @@ time: 2
 servings: 1
 protein: 30
 kcal: 520
-status: Draft
+status: Approved
 ---
 # Chilli Cheese Toast
-
-> [!warning] Draft
-> Not yet approved.
 
 **Simple version · 2 min hands-on · 1 serving (2 toasts) · ~30 g protein · ~520 kcal**
 
