@@ -4,9 +4,11 @@
 
 - Letters on Ethics — Seneca
 - Bhagavad Gita — Gita Press, Gorakhpur
+- Mahabharata — C. Rajagopalachari's retelling (Bharatiya Vidya Bhavan)
 - Walden and On the Duty of Civil Disobedience — Henry David Thoreau
 - Plutarch — selections from the *Lives*
 - Plato — *The Last Days of Socrates*, then *Republic*
+- Nicomachean Ethics — Aristotle
 - Epictetus — *Enchiridion*, then *Discourses*
 - Meditations — Marcus Aurelius, tr. Gregory Hays
 - How to Live a Meaningful Life: Using Design Thinking to Unlock Purpose, Joy, and Flow Every Day — Bill Burnett and Dave Evans
@@ -36,3 +38,4 @@
 
 - The Master and Margarita — Mikhail Bulgakov, tr. Pevear & Volokhonsky (Penguin Classics Deluxe, 2016)
 - Middlemarch — George Eliot
+- Shakespeare — *King Lear* and *Hamlet*
