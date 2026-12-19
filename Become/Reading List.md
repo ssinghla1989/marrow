@@ -8,9 +8,11 @@
 - Plutarch — selections from the *Lives*
 - Plato — *The Last Days of Socrates*, then *Republic*
 - Epictetus — *Enchiridion*, then *Discourses*
+- Meditations — Marcus Aurelius, tr. Gregory Hays
 - How to Live a Meaningful Life: Using Design Thinking to Unlock Purpose, Joy, and Flow Every Day — Bill Burnett and Dave Evans
 - Essays — Michel de Montaigne, tr. M. A. Screech
 - The Wisdom of Life — Arthur Schopenhauer
+- Essays and Aphorisms — Arthur Schopenhauer, tr. R. J. Hollingdale (Penguin)
 
 ## Health
 
