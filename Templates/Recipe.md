@@ -9,9 +9,9 @@ status: Approved
 # {{title}}
 
 > [!info] From YouTube only
-> Ingredients and steps follow the linked video. I only scaled quantities and converted them to metric (≈ = converted from cups or spoons). My own ideas are under **Suggestions**.
+> Ingredients, amounts and steps are exactly as in the video. My own ideas are under **Suggestions**.
 
-*Creator · — min · scale · ~— g protein · ~— kcal*
+*Creator · — min · serves — · ~— g protein · ~— kcal*
 
 ▶ [Watch on YouTube](https://www.youtube.com/)
 

@@ -1,48 +1,40 @@
 ---
 meal: [Breakfast, Pre-gym]
-time: 2
+time: 15
 servings: 1
-protein: 30
-kcal: 520
+protein: 18
+kcal: 232
 status: Approved
 ---
 # Chilli Cheese Toast
 
-**Simple version · 2 min hands-on · 1 serving (2 toasts) · ~30 g protein · ~520 kcal**
+> [!info] From YouTube only
+> Ingredients and steps are exactly as in the video's description. My own ideas are under **Suggestions**.
 
-▶ [Watch: Cheese Chilli Toast in the Air Fryer, Saumya Anil (English)](https://www.youtube.com/watch?v=DlOTJ0ikzug)
+*A1keto (recipe credited to Emily English) · about 15 min · serves 1 · 18 g protein · 232 kcal (the video's numbers)*
 
-- 2 slices sourdough
-- 100 g whole-milk cottage cheese
-- 40 g mature cheddar, grated
-- 1 green chili, chopped, or a pinch of Kashmiri chili powder
+▶ [Watch: High Protein Chilli Cheese Toasts, A1keto (English)](https://www.youtube.com/watch?v=wvvVIXu_3-k)
 
-1. Mix the cottage cheese, cheddar and chili, and spread it on the bread.
-2. Air-fry at 200 °C for 8–10 minutes until bubbling.
+## Ingredients
 
-## Full version
+- 1 slice sourdough bread
+- 2 tbsp cottage cheese (full fat or low fat)
+- 25 g mature cheddar, grated
+- ¼ red onion, finely diced
+- ¼ green pepper, finely diced
+- 1 tbsp fresh coriander (or parsley)
+- ½ tsp fresh chopped green chilli
+- Salt and black pepper
 
-*15 min · 1 serving (2 toasts) · 31 g protein · ~560 kcal. More ingredients, more flavor, for when you have time.*
+## Steps
 
-▶ [Watch: High Protein Chilli Cheese Toasts, A1keto (English)](https://www.youtube.com/shorts/wvvVIXu_3-k). The recipe is credited to Emily English.
+1. In a bowl, mix the 2 tbsp cottage cheese with the 25 g grated cheddar, the diced ¼ red onion, the diced ¼ green pepper, 1 tbsp coriander, ½ tsp green chilli, salt and black pepper.
+2. Spread the mixture on the slice of sourdough.
+3. Air-fry at 200 °C for 8–10 minutes, or bake at 200 °C (fan + grill) for 10–12 minutes.
+4. Eat hot.
 
-### Ingredients
+## Suggestions
 
-- 2 slices sourdough (~50 g each)
-- 100 g whole-milk cottage cheese
-- 40 g mature cheddar, grated
-- 50 g red onion, finely diced
-- 60 g green bell pepper, finely diced
-- 5 g cilantro, chopped
-- 3 g green chili, finely chopped
-- A pinch each of salt and black pepper
+*My ideas, not from the video.*
 
-### Steps
-
-1. Mix the cottage cheese, cheddar, onion, bell pepper, cilantro, green chili, salt and pepper.
-2. Spread it thickly over the bread, right to the edges.
-3. Air-fry at 200 °C for 8–10 minutes until the top is golden and bubbling.
-
-### Tip
-
-For a lighter pre-gym snack, make one toast: about 16 g protein and ~280 kcal.
+- One commenter's top burned at 200 °C (400 °F) for 8 minutes. Check yours from about 6 minutes.

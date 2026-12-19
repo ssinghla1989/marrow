@@ -1,56 +1,46 @@
 ---
 meal: [Pre-gym]
-time: 12
-servings: 1
-protein: 25
-kcal: 290
+time: 20
+servings: 2
+protein: 7
+kcal: 120
 status: Approved
 ---
 # Boiled-Egg Chaat
 
-**Simple version · 12 min, mostly waiting · 1 serving · ~25 g protein · ~290 kcal**
+> [!info] From YouTube only
+> Ingredients and steps are exactly as in the creator's written recipe for this video. My own ideas are under **Suggestions**.
 
-▶ [Watch: Egg Chaat with boiled eggs, Jinoo's Kitchen (English)](https://www.youtube.com/watch?v=JRMmOmAw_II)
+*Jinoo's Kitchen · about 20 min · serves 2 · ~7 g protein · ~120 kcal per serving*
 
-- 4 eggs
-- 2 g chaat masala
-- A squeeze of lemon
+▶ [Watch: Egg chaat recipe (Anda chaat), Jinoo's Kitchen (English)](https://www.youtube.com/watch?v=JRMmOmAw_II)
 
-1. Boil the eggs 10–11 minutes until the yolks are fully set, then cool and peel.
-2. Halve them and sprinkle with the chaat masala and lemon.
+## Ingredients
 
-## Full version
+- 2 large eggs, boiled
+- Oil, for shallow frying (no amount given)
+- 2 tbsp chopped onion
+- 2 tbsp chopped tomato
+- ½ tsp chopped green chilli
+- Salt, to taste
+- 2 tsp chopped coriander leaves
+- A pinch of black pepper powder
+- A pinch of chilli powder
+- A pinch of cumin powder
+- A pinch of chaat masala
 
-*15 min · 1 serving · 25 g protein · ~310 kcal. More ingredients, more flavor, for when you have time.*
+## Steps
 
-▶ [Watch: Street Style Egg Chaat, Kabita's Kitchen (Hindi)](https://www.youtube.com/watch?v=hKFOLLmK1gM). She pan-fries the eggs in butter; this version skips the frying.
+1. Boil the 2 eggs, peel them and cut them into thin slices.
+2. Heat oil in a pan for shallow frying. Fry the egg slices until golden on both sides. Drain off the extra oil, and handle the slices gently so the yolk stays inside the white.
+3. In a separate bowl, mix the 2 tbsp onion, 2 tbsp tomato, ½ tsp green chilli and salt.
+4. Arrange the fried egg slices on a plate and spoon the onion-tomato mix over them.
+5. Sprinkle over a pinch each of pepper powder, chilli powder, cumin powder and chaat masala, and a little salt.
+6. Garnish with the 2 tsp coriander and serve fresh.
 
-### Temperature
+## Suggestions
 
-| Cook | Time | Safe internal temp |
-|---|---|---|
-| Eggs into boiling water | 10–11 min, then cold water | 71 °C: yolk fully set |
+*My ideas, not from the video.*
 
-### Ingredients
-
-- 4 pasture-raised eggs
-- 30 g red onion, finely chopped
-- 40 g Roma tomato, seeded and chopped
-- 1 green chili, finely chopped
-- 5 g cilantro, chopped
-- 10 ml lemon juice
-- 2 g chaat masala
-- 1 g Kashmiri chili powder
-- 1 g cumin powder
-- A pinch of kala namak
-
-### Steps
-
-1. Lower the eggs into boiling water and cook 10–11 minutes. Move them to cold water for 2 minutes, then peel.
-2. Halve or quarter the eggs and put them in a bowl or box.
-3. Scatter the onion, tomato, green chili and cilantro on top.
-4. Sprinkle the chaat masala, chili powder, cumin and kala namak, then squeeze over the lemon.
-
-### Tip
-
-Boil 8 eggs at once and keep the extra 4 in the fridge for the next day. That's within your 2-day rule.
+- For boiling the eggs, see [[Boiled Eggs]] (12 minutes for a fully set yolk).
+- The whole recipe (both servings) is ~13 g protein. For a pre-gym snack you'd probably want to eat all of it.
