@@ -1,6 +1,6 @@
 filters:
   and:
-    - file.inFolder("Do/Health/Recipes")
+    - file.inFolder("2 Do/1 Health/Recipes")
 
 properties:
   file.name:
