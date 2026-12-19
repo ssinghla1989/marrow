@@ -4,12 +4,9 @@ time: 40
 servings: 2
 protein: 50
 kcal: 600
-status: Draft
+status: Approved
 ---
 # Mutton Keema
-
-> [!warning] Draft
-> Not yet approved.
 
 > [!info] From YouTube only
 > Ingredients and steps follow the linked video. I only converted it to metric (≈ = converted from cups or spoons). My own ideas are under **Suggestions**.

@@ -32,4 +32,4 @@ Lose waist fat and build muscle. Protein about 125–160 g a day across breakfas
 
 Meals come only from **Recipes**, which holds the 10–15 dishes I actually love.
 
-Browse them by meal in [[Meals.base|Meals]]: tabs for Breakfast, Lunch, Pre-gym and Dinner. Each recipe is **Draft** until I approve it. **Recipes come only from YouTube**: ingredients and steps follow the video exactly, only scaled and converted to metric. Recipes I pick have a **simple version** and a **full version**, each with its own video. Recipes you share have just that one video's recipe. Any idea that isn't in the video goes under **Suggestions**. Creators can be Indian or not, in Hindi or English.
+Browse them by meal in [[Meals.base|Meals]]: tabs for Breakfast, Lunch, Pre-gym and Dinner. Each recipe is **Draft** until I approve it. **Recipes come only from YouTube**: ingredients and steps follow the video exactly, only scaled and converted to metric. Each recipe follows **one video**, and every step names its ingredients and amounts. Any idea that isn't in the video goes under **Suggestions**. Creators can be Indian or not, in Hindi or English.
