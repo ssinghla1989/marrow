@@ -8,6 +8,7 @@
 - Plutarch — selections from the *Lives*
 - Plato — *The Last Days of Socrates*, then *Republic*
 - Epictetus — *Enchiridion*, then *Discourses*
+- How to Live a Meaningful Life: Using Design Thinking to Unlock Purpose, Joy, and Flow Every Day — Bill Burnett and Dave Evans
 
 ## Health
 
